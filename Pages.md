@@ -15,7 +15,7 @@ Pages are the base building block to display data. WeeWX-jas has the following p
 - month-archive
 - year
 
-Page content consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts) and [sections](link). The content of a page is controlled via the `[[[[pages]]]]` option.
+Page content consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts) and [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections). The content of a page is controlled via the `[[[[pages]]]]` option.
 
 ```
         [[[Extras]]]
