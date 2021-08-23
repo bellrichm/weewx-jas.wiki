@@ -1,6 +1,6 @@
 # Sections
 
-A weewx-jas [page](https://github.com/bellrichm/weewx-jas/wiki/Pages) consists of [charts](link) and sections.
+A weewx-jas [page](https://github.com/bellrichm/weewx-jas/wiki/Pages) consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts) and sections.
 Sections display information other than charts and can included on any [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 ## current
