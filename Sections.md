@@ -45,21 +45,6 @@ A configured `cuurent` section would look something like this.
                     [[[[[[dewpoint]]]]]]
                     [[[[[[outHumidity]]]]]]
 ```
-### observation
-
-An observation can be displayed more promimently by setting `observation =` to the desired observation.
-
-A configured `cuurent` section would look something like this.
-
-```
-            [[[[current]]]]
-                observation = outTemp
-                [[[[[observations]]]]]
-                    [[[[[[heatindex]]]]]]
-                    [[[[[[windchill]]]]]]
-                    [[[[[[dewpoint]]]]]]
-                    [[[[[[outHumidity]]]]]]
-```
 
 ## radar
 
