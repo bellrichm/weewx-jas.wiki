@@ -1,7 +1,7 @@
 # Sections
 
-A WeeWX-jas [page](link) consists of [charts](link) and sections.
-Sections display information other than charts and can included on any [page](link).
+A weewx-jas [page](https://github.com/bellrichm/weewx-jas/wiki/Pages) consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts) and sections.
+Sections display information other than charts and can included on any [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 ## current
 
@@ -29,6 +29,22 @@ A configured `minmax` section would look something like this.
                     [[[[[[dewpoint]]]]]]
                     [[[[[[outHumidity]]]]]]  
 ```
+
+### observation
+
+An observation can be displayed more promimently by setting `observation =` to the desired observation.
+
+A configured `cuurent` section would look something like this.
+
+```
+            [[[[current]]]]
+                observation = outTemp
+                [[[[[observations]]]]]
+                    [[[[[[heatindex]]]]]]
+                    [[[[[[windchill]]]]]]
+                    [[[[[[dewpoint]]]]]]
+                    [[[[[[outHumidity]]]]]]
+```
 ### observation
 
 An observation can be displayed more promimently by setting `observation =` to the desired observation.
@@ -48,12 +64,12 @@ A configured `cuurent` section would look something like this.
 ## radar
 
 No configuration of the `radar` section is required.
-It just needs to be included on a [page](link).
+It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 ## reload
 
-Experimental. May be removed.
+Experimental
 
 ## thisdate
 
-##  zoomcontrol
+## zoomcontrol

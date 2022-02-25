@@ -5,14 +5,14 @@ Both [reference documentation](https://apexcharts.com/docs/creating-first-javasc
 [examples](https://apexcharts.com/javascript-chart-demos/) exist.
 WeeWX-jas contains some basic charts.
 Additional charts can be defined via the `[[[[charts]]]]` option.
-This defines the chart, to use the chart it must be included on a [page](link).
+This defines the chart, to use the chart it must be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 The section under the `[[[[charts]]]]` section is the name of the chart.
 This can be any value.
 Under the chart name, are the ApexChart options.
 With the exception of the `[[[[[[series]]]]]]` option, these map direvtly to the ApexCharts options.
 The `[[[[[[series]]]]]]` option can have `N` subsections.
 Each section is WeeWX observation to be plotted.
-WeeWX-jas will create the `name` and `data` options for each series.
+weewx-jas will create the `name` and `data` options for each series.
 A very simple line chart of the `inTemp` observation would look like ths.
 
 ```
