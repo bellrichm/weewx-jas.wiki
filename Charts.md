@@ -16,6 +16,9 @@ weewx-jas will create the `name` and `data` options for each series.
 A very simple line chart of the `inTemp` observation would look like ths.
 
 ```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
             [[[[charts]]]]
                 [[[[[inTemp]]]]]
                     [[[[[[chart]]]]]]

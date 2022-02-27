@@ -7,11 +7,36 @@ Sections display information other than charts and can included on any [page](ht
 
 This section is used to display the current value of WeeWX observations.
 Each observation to be displayed is 'listed' below the `[[[[current]]]]` setting.
+An observation can be displayed more promimently by setting `observation =` to the desired observation.
+
+A configured `current` section would look something like this.
+
+```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
+            [[[[current]]]]
+                observation = outTemp
+                [[[[[observations]]]]]
+                    [[[[[[outTemp]]]]]]
+                    [[[[[[heatindex]]]]]]
+                    [[[[[[windchill]]]]]]
+                    [[[[[[dewpoint]]]]]]
+                    [[[[[[outHumidity]]]]]] 
+```
 
 ## forecast
 
 WeeWX-jas uses [Aeris](https://www.aerisweather.com) for its forecast information.
-The `client_id =` and `client_secret =` must be set.
+There is no configuration, but the `client_id =` and `client_secret =` must be set and then included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
+
+```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
+            client_id = REPLACE_ME
+            client_secret = REPLACE_ME
+```
 
 ## minmax
 
@@ -21,6 +46,9 @@ Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
 A configured `minmax` section would look something like this.
 
 ```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
             [[[[minmax]]]]
                 [[[[[observations]]]]]
                     [[[[[[outTemp]]]]]]
@@ -30,31 +58,54 @@ A configured `minmax` section would look something like this.
                     [[[[[[outHumidity]]]]]]  
 ```
 
-### observation
-
-An observation can be displayed more promimently by setting `observation =` to the desired observation.
-
-A configured `cuurent` section would look something like this.
-
-```
-            [[[[current]]]]
-                observation = outTemp
-                [[[[[observations]]]]]
-                    [[[[[[heatindex]]]]]]
-                    [[[[[[windchill]]]]]]
-                    [[[[[[dewpoint]]]]]]
-                    [[[[[[outHumidity]]]]]]
-```
-
 ## radar
 
 No configuration of the `radar` section is required.
 It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
-## reload
-
-Experimental
-
 ## thisdate
 
-## zoomcontrol
+A configured `thisdate` section would look something like this.
+
+```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
+            [[[[thisdate]]]]
+                [[[[[observations]]]]]
+                    [[[[[[outTemp]]]]]]
+                    [[[[[[heatindex]]]]]]
+                    [[[[[[windchill]]]]]]
+                    [[[[[[dewpoint]]]]]]
+                    [[[[[[outHumidity]]]]]]  
+```
+
+```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
+            client_id = REPLACE_ME
+            client_secret = REPLACE_ME
+             
+            [[[[current]]]]
+                observation = outTemp
+                [[[[[observations]]]]]
+                    [[[[[[outTemp]]]]]]
+                    
+            [[[[minmax]]]]
+                [[[[[observations]]]]]
+                    [[[[[[outTemp]]]]]]
+                    
+            [[[[thisdate]]]]
+                [[[[[observations]]]]]
+                    [[[[[[outTemp]]]]]]
+                    
+            [[[[pages]]]]
+                [[[[[day]]]]]
+                    [[[[[[current]]]]]]
+                    [[[[[[minmax]]]]]]
+                    [[[[[[forecast]]]]]]
+                    [[[[[[radar]]]]]]
+                [[[[[year]]]]] 
+                    [[[[[[thisdate]]]]]]
+``` 

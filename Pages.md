@@ -2,37 +2,63 @@
 
 Pages are the base building block to display data. WeeWX-jas has the following pages.
 
-- index - Generates the homepage, index.html. Can be configured to display different intervals of data via the `index_page_interval` option.
-- day - Generates chars for the current day. The data is not aggregated
-- last24hours - Generates charts for the last the last 24 hours. The data is not aggregated.
-- yesterday - Generates charts for the previous day. The data is not aggregated.
-- week - Generates charts for the current week. The data is aggregated by the hour.
-- last7days - Generates charts for previous 7 days. The data is aggregated by the hour.
-- month - Generates charts for the current month. The data is aggregated by the day.
-- last31days - Generates charts for previous 31 days. The data is aggregated by the day.
-- year - Generates charts for the current month. The data is aggregated by the day.
-- last366days - Generates charts for previous 366 days. The data is aggregated by the day.
-- month-archive
-- year
+| Name          | Description                                                                   |
+|---------------|-------------------------------------------------------------------------------|
+| day           | Generates charts for the current day. The data is not aggregated.             |
+| last24hours   | Generates charts for the last the last 24 hours. The data is not aggregated.  |
+| yesterday     | Generates charts for the previous day. The data is not aggregated.            |
+| week          | Generates charts for the current week. The data is aggregated by the hour.    |
+| last7days     | Generates charts for previous 7 days. The data is aggregated by the hour.     |
+| month.        | Generates charts for the current month. The data is aggregated by the day.    |
+| last31days    | Generates charts for previous 31 days. The data is aggregated by the day.     |
+| year          | Generates charts for the current year. The data is aggregated by the day.     |
+| last366days   | Generates charts for previous 366 days. The data is aggregated by the day.    |
+| month-archive | Generates charts for a historical month. The data is aggregated by the day.   |
+| year-archive  | Generates charts for a historical year. The data is aggregated by the day.    |
 
-Page content consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts)
-and [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections).
-The content of a page is controlled via the `[[[[pages]]]]` option.
-
-```
-        [[[Extras]]]
-            [[[[pages]]]]
-                [[[[[index]]]]]
-                    [[[[[[observations]]]]]]
-                    [[[[[[outTemp]]]]]]
-                    [[[[[[barometer]]]]]]
-                [[[[[yesterday]]]]]
-                    [[[[[[outTemp]]]]]]
-                    [[[[[[barometer]]]]]]                    
-```
+The year-archive and month-archive are more like a template that will generate a page for every
+year and every year/month in the database.
 
 ## Page Options
 
-### in_navbar  
+### in_navbar
 
-### layout
+Controls if the page shows in the navigation bar.
+
+
+### reload
+
+When true, adds code to automatically reload the page.
+The default is `false`.
+
+### wait_seconds
+
+The interval to reload the page.
+A setting of 300 means the page will reload on the hour, five minutes after, 10 minutes after, etc.
+The default is `300`.
+
+### delay_seconds
+The time to wait after the interval has reached before reloading the page.
+This gives WeeWX time to generate the data.
+The default is `60`.
+
+### zoomControl
+
+Adds a date range picker to limit the data displayed.
+This does not change the aggregate interval.
+
+The pages to be displayed is controlled via the `[[[[pages]]]]` option.
+The following will create a website with a `day` and `year` pages.
+The `day` page will automatically reload and 
+the `year` page will a date range picker to limit the data.
+
+```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
+            [[[[pages]]]]
+                [[[[[day]]]]]
+                    reload = True
+                [[[[[year]]]]]
+                    zoomControl = True
+                ```
