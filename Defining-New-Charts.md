@@ -1,4 +1,4 @@
-# Charts
+# Defining New Charts
 
 WeeWX uses ApexCharts to generate the charts.
 Both [reference documentation](https://apexcharts.com/docs/creating-first-javascript-chart/) and
