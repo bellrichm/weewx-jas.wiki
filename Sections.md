@@ -108,4 +108,4 @@ A configured `thisdate` section would look something like this.
                     [[[[[[radar]]]]]]
                 [[[[[year]]]]] 
                     [[[[[[thisdate]]]]]]
-``` 
+```

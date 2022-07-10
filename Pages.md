@@ -25,7 +25,6 @@ year and every year/month in the database.
 
 Controls if the page shows in the navigation bar.
 
-
 ### reload
 
 When true, adds code to automatically reload the page.
@@ -38,6 +37,7 @@ A setting of 300 means the page will reload on the hour, five minutes after, 10 
 The default is `300`.
 
 ### delay_seconds
+
 The time to wait after the interval has reached before reloading the page.
 This gives WeeWX time to generate the data.
 The default is `60`.
@@ -49,7 +49,7 @@ This does not change the aggregate interval.
 
 The pages to be displayed is controlled via the `[[[[pages]]]]` option.
 The following will create a website with a `day` and `year` pages.
-The `day` page will automatically reload and 
+The `day` page will automatically reload and
 the `year` page will a date range picker to limit the data.
 
 ```

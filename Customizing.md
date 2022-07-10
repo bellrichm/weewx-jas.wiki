@@ -1,18 +1,18 @@
 # Customizing
 
 A primary goal of WeeWX-jas is for it to be highly customizable. It has the following structure.
- 
+
 ## Pages
- 
+
 [Pages](https://github.com/bellrichm/WeeWX-jas/wiki/Pages) have the following attributes.
- 
+
 - They contain [sections](https://github.com/bellrichm/WeeWX-MQTTSubscribe/wiki/Sections).
 - A page contains data for a predefined interval of time, like a day or week.
 - The pages to be displayed is fully customizabele.
 - The sections that are on a page is fully customizable.
- 
+
 ## Sections
- 
+
 [Sections](https://github.com/bellrichm/WeeWX-jas/wiki/Sections) have the following attributes.
 
 - Can either display certain data such as current conditions, minimums/maximums or charts.
