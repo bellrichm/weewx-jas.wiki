@@ -79,6 +79,11 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ## thisdate
 
+### [[[[[observations]]]]]
+
+#### [[[[[[*observation*]]]]]]
+
+##### type
 A configured `thisdate` section would look something like this.
 
 ```
