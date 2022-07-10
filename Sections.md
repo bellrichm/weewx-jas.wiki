@@ -53,6 +53,10 @@ There is no configuration, but the `client_id =` and `client_secret =` must be s
 This section is used to display the min/max value of WeeWX observations.
 Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
 
+### [[[[[observations]]]]]
+
+#### [[[[[[*observation*]]]]]]
+
 A configured `minmax` section would look something like this.
 
 ```
