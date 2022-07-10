@@ -14,6 +14,8 @@ Pages are the base building block to display data. WeeWX-jas has the following p
 | year          | Generates charts for the current year. The data is aggregated by the day.     |
 | last366days   | Generates charts for previous 366 days. The data is aggregated by the day.    |
 | month-archive | Generates charts for a historical month. The data is aggregated by the day.   |
+| yeartoyear    | Generates charts that allow comparing data across multiple years.             |
+| multiyear     | Generates charts that have my;tiple years in the x-axis.                      |
 | year-archive  | Generates charts for a historical year. The data is aggregated by the day.    |
 
 The year-archive and month-archive are more like a template that will generate a page for every
@@ -21,26 +23,34 @@ year and every year/month in the database.
 
 ## Page Options
 
+### delay_seconds
+
+The time to wait after the interval has reached before reloading the page.
+This gives WeeWX time to generate the data.
+The default is `60`.
+
+## enable
+
+## end
+
 ### in_navbar
 
 Controls if the page shows in the navigation bar.
+
+## mqtt
 
 ### reload
 
 When true, adds code to automatically reload the page.
 The default is `false`.
 
+## start
+
 ### wait_seconds
 
 The interval to reload the page.
 A setting of 300 means the page will reload on the hour, five minutes after, 10 minutes after, etc.
 The default is `300`.
-
-### delay_seconds
-
-The time to wait after the interval has reached before reloading the page.
-This gives WeeWX time to generate the data.
-The default is `60`.
 
 ### zoomControl
 
