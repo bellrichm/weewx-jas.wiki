@@ -7,7 +7,17 @@ Sections display information other than charts and can included on any [page](ht
 
 This section is used to display the current value of WeeWX observations.
 Each observation to be displayed is 'listed' below the `[[[[current]]]]` setting.
+
+### observation
 An observation can be displayed more promimently by setting `observation =` to the desired observation.
+
+### [*observation*]
+
+#### source
+
+#### suffix
+
+#### type
 
 A configured `current` section would look something like this.
 
