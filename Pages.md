@@ -1,4 +1,4 @@
-# [[[[pages]]]]
+# The `[[[[pages]]]]` section
 
 Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
@@ -26,9 +26,9 @@ year and every year/month in the database.
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
 The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
 
-## [[[[[*page*]]]]]
+## The `[[[[[*page-name*]]]]]` section
 
-This is the name of the page to displayed.
+Each page to be displayed has its own section that is the name of the page.
 It is one of the values listed in the above table. 
 
 ### delay_seconds
@@ -48,6 +48,8 @@ When set to `false`, the page will not be displayed
 Controls if the page shows in the navigation bar.
 
 ### mqtt
+
+Controls if page sections are updated with MQTT data.
 
 ### reload
 
