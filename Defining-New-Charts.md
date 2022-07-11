@@ -1,9 +1,27 @@
 # Defining New Charts
 
-WeeWX uses ApexCharts to generate the charts.
-Both [reference documentation](https://apexcharts.com/docs/creating-first-javascript-chart/) and
-[examples](https://apexcharts.com/javascript-chart-demos/) exist.
-WeeWX-jas contains some basic charts.
+WeeWX uses [Apache ECharts](https://echarts.apache.org/en/index.html) to generate the charts.
+Both [reference documentation](https://echarts.apache.org/handbook/en/get-started) exist.
+WeeWX-jas contains some [basic charts](ToDo:).
+
+## [[[[chart_definitions]]]]
+
+### [[[[[*chart*]]]]]
+
+#### [[[[[[weewx]]]]]]
+
+##### data_binding
+
+#### [[[[[[series]]]]]]
+
+##### [[[[[[[*name*]]]]]]]
+
+###### [[[[[[[[weewx]]]]]]]]
+
+####### observation
+
+####### data_binding
+
 Additional charts can be defined via the `[[[[charts]]]]` option.
 This defines the chart, to use the chart it must be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 The section under the `[[[[charts]]]]` section is the name of the chart.

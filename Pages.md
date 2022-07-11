@@ -1,6 +1,8 @@
-# Pages
+# [[[[pages]]]]
 
-Pages are the base building block to display data. WeeWX-jas has the following pages.
+Pages are the base building block to display data.
+Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
+WeeWX-jas has the following pages.
 
 | Name          | Description                                                                   |
 |---------------|-------------------------------------------------------------------------------|
@@ -21,7 +23,10 @@ Pages are the base building block to display data. WeeWX-jas has the following p
 The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
 
-## Page Options
+The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
+The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
+
+## Page options
 
 ### delay_seconds
 
@@ -56,6 +61,12 @@ The default is `300`.
 
 Adds a date range picker to limit the data displayed.
 This does not change the aggregate interval.
+
+### [[[[[*page*]]]]]
+
+#### layout
+
+#### series_type
 
 The pages to be displayed is controlled via the `[[[[pages]]]]` option.
 The following will create a website with a `day` and `year` pages.

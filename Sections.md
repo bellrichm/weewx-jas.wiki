@@ -3,12 +3,13 @@
 A weewx-jas [page](https://github.com/bellrichm/weewx-jas/wiki/Pages) consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts) and sections.
 Sections display information other than charts and can included on any [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
-## current
+## [[[[current]]]]
 
 This section is used to display the current value of WeeWX observations.
 Each observation to be displayed is 'listed' below the `[[[[current]]]]` setting.
 
 ### observation
+
 An observation can be displayed more promimently by setting `observation =` to the desired observation.
 
 ### [*observation*]
@@ -35,7 +36,7 @@ A configured `current` section would look something like this.
                     [[[[[[outHumidity]]]]]] 
 ```
 
-## forecast
+## [[[[forecast]]]]
 
 WeeWX-jas uses [Aeris](https://www.aerisweather.com) for its forecast information.
 There is no configuration, but the `client_id =` and `client_secret =` must be set and then included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
@@ -48,7 +49,7 @@ There is no configuration, but the `client_id =` and `client_secret =` must be s
             client_secret = REPLACE_ME
 ```
 
-## minmax
+## [[[[minmax]]]]
 
 This section is used to display the min/max value of WeeWX observations.
 Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
@@ -72,18 +73,19 @@ A configured `minmax` section would look something like this.
                     [[[[[[outHumidity]]]]]]  
 ```
 
-## radar
+## [[[[radar]]]]
 
 No configuration of the `radar` section is required.
 It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
-## thisdate
+## [[[[thisdate]]]]
 
 ### [[[[[observations]]]]]
 
 #### [[[[[[*observation*]]]]]]
 
 ##### type
+
 A configured `thisdate` section would look something like this.
 
 ```
