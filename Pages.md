@@ -26,7 +26,10 @@ year and every year/month in the database.
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
 The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
 
-## Page options
+## [[[[[*page*]]]]]
+
+This is the name of the page to displayed.
+It is one of the values listed in the above table. 
 
 ### delay_seconds
 
@@ -34,22 +37,24 @@ The time to wait after the interval has reached before reloading the page.
 This gives WeeWX time to generate the data.
 The default is `60`.
 
-## enable
+### enable
 
-## end
+When set to `false`, the page will not be displayed
+
+### end
 
 ### in_navbar
 
 Controls if the page shows in the navigation bar.
 
-## mqtt
+### mqtt
 
 ### reload
 
 When true, adds code to automatically reload the page.
 The default is `false`.
 
-## start
+### start
 
 ### wait_seconds
 
@@ -62,16 +67,22 @@ The default is `300`.
 Adds a date range picker to limit the data displayed.
 This does not change the aggregate interval.
 
-### [[[[[*page*]]]]]
 
 #### layout
 
+This option is on valid in the `forecast` subsection.
+It should be set to `row`
+
 #### series_type
 
-The pages to be displayed is controlled via the `[[[[pages]]]]` option.
+This option us only valid for `charts`.
+The only valid value is `mqtt`
+When set to `mqtt`, the chart updates with mqtt data.
+
 The following will create a website with a `day` and `year` pages.
-The `day` page will automatically reload and
-the `year` page will a date range picker to limit the data.
+The `day` page will automatically reload.
+Thw `year` page will a date range picker. 
+This be used to ‘zoom in’.
 
 ```
 [StdReport]
