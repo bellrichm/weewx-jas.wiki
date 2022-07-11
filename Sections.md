@@ -6,17 +6,14 @@ Sections display information other than charts and can included on any [page](ht
 ## The `[[[[current]]]]` section
 
 This section is used to display the current value of WeeWX observations.
-Each observation to be displayed is 'listed' below the `[[[[current]]]]` setting.
 
-### The [[[[[observations]]]]]` section
-
-#### The `[[[[[[*observation-name*]]]]]]` section
+### observation
 
 An observation can be displayed more promimently by setting `observation =` to the desired observation.
 
-#### The `[[[[[*observation-name*]]]]]` section
+### The `[[[[[observations]]]]]` section
 
-Each observation to be displayed has its own section that is the name of the observation.
+#### The `[[[[[[*observation-name*]]]]]]` section
 
 ##### source
 
@@ -86,7 +83,7 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ## The `[[[[thisdate]]]]` section
 
-### The [[[[[observations]]]]]` section
+### The `[[[[[observations]]]]]` section
 
 #### The `[[[[[[*observation-name*]]]]]]` section
 
