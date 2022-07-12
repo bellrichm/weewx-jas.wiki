@@ -19,7 +19,7 @@ WeeWX-jas has the following pages.
 | yeartoyear    | Generates charts that allow comparing data across multiple years.             |
 | multiyear     | Generates charts that have my;tiple years in the x-axis.                      |
 | year-archive  | Generates charts for a historical year. The data is aggregated by the day.    |
-| debug         | Generates a d4bug page. Most useful for debugging MQTT setup.                 | 
+| debug         | Generates a d4bug page. Most useful for debugging MQTT setup.                 |
 
 The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
@@ -30,7 +30,7 @@ The order of the [[[[[*page*]]]]] sections is the order the pages will be displa
 ## The `[[[[[*page-name*]]]]]` section
 
 Each page to be displayed has its own section that is the name of the page.
-It is one of the values listed in the above table. 
+It is one of the values listed in the above table.
 
 ### delay_seconds
 
@@ -70,7 +70,6 @@ The default is `300`.
 Adds a date range picker to limit the data displayed.
 This does not change the aggregate interval.
 
-
 #### layout
 
 This option is on valid in the `forecast` subsection.
@@ -84,7 +83,7 @@ When set to `mqtt`, the chart updates with mqtt data.
 
 The following will create a website with a `day` and `year` pages.
 The `day` page will automatically reload.
-Thw `year` page will a date range picker. 
+Thw `year` page will a date range picker.
 This be used to ‘zoom in’.
 
 ```
