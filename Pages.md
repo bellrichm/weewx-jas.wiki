@@ -19,6 +19,7 @@ WeeWX-jas has the following pages.
 | yeartoyear    | Generates charts that allow comparing data across multiple years.             |
 | multiyear     | Generates charts that have my;tiple years in the x-axis.                      |
 | year-archive  | Generates charts for a historical year. The data is aggregated by the day.    |
+| debug         | Generates a d4bug page. Most useful for debugging MQTT setup.                 | 
 
 The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
