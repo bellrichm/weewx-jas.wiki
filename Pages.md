@@ -83,7 +83,7 @@ When set to `mqtt`, the chart updates with mqtt data.
 
 The following will create a website with a `day` and `year` pages.
 The `day` page will automatically reload.
-Thw `year` page will a date range picker.
+Thw `year` page will have a date range picker.
 This be used to ‘zoom in’.
 
 ```

@@ -21,6 +21,17 @@ An observation can be displayed more promimently by setting `observation =` to t
 
 ##### type
 
+#### max_decimals
+
+The maximum number of decimals to display for this observation.
+The default is not set.
+
+#### mqtt
+
+When set to false the observation will not be updated from the MQTT message.
+This is useful for observations that are 'summed', like rain and ET.
+The default is `True`.
+
 A configured `current` section would look something like this.
 
 ```
