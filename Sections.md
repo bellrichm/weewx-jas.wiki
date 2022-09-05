@@ -18,14 +18,10 @@ The default is not set.
 
 ### The `[[[[[observations]]]]]` section
 
-#### The `[[[[[[*observation-name*]]]]]]` section
+#### The `[[[[[[observation-name]]]]]]` section
 
-##### source
-
-##### suffix
-
-##### type
-
+Each section is the name of a WeeWX observation to be displayed.
+The observations are displayed in the order that they are in.
 #### max_decimals
 
 The maximum number of decimals to display for this observation.
@@ -36,6 +32,16 @@ The default is not set.
 When set to false the observation will not be updated from the MQTT message.
 This is useful for observations that are 'summed', like rain and ET.
 The default is `True`.
+
+##### suffix
+
+Additional text to be appended to the observation value.
+This can be a combination of WeeWX `tags`.
+
+##### type
+
+The WeeWX `aggregate_type`.
+The default is not having it set.
 
 A configured `current` section would look something like this.
 
@@ -73,9 +79,10 @@ Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
 
 ### The `[[[[[observations]]]]]` section
 
-#### The `[[[[[[*observation-name*]]]]]]` section
+#### The `[[[[[[observation-name]]]]]]` section
 
-Each observation to be displayed has its own section that is the name of the observation.
+Each section is the name of a WeeWX observation to be displayed.
+The observations are displayed in the order that they are in.
 
 A configured `minmax` section would look something like this.
 
@@ -101,12 +108,15 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ### The `[[[[[observations]]]]]` section
 
-#### The `[[[[[[*observation-name*]]]]]]` section
+#### The `[[[[[[observation-name]]]]]]` section
 
-Each observation to be displayed has its own section that is the name of the observation.
+Each section is the name of a WeeWX observation to be displayed.
+The observations are displayed in the order that they are in.
 
 ##### type
 
+The WeeWX `aggregate_type`.
+The default is not having it set.
 A configured `thisdate` section would look something like this.
 
 ```
