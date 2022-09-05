@@ -11,6 +11,11 @@ This section is used to display the current value of WeeWX observations.
 
 An observation can be displayed more promimently by setting `observation =` to the desired observation.
 
+### header_max_decimals
+
+The maximum number of decimals to display for the 'header' observation.
+The default is not set.
+
 ### The `[[[[[observations]]]]]` section
 
 #### The `[[[[[[*observation-name*]]]]]]` section
