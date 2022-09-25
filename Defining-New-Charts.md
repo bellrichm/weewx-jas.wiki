@@ -4,19 +4,23 @@ WeeWX uses [Apache ECharts](https://echarts.apache.org/en/index.html) to generat
 Both [reference documentation](https://echarts.apache.org/handbook/en/get-started) exist.
 WeeWX-jas contains some [basic charts](ToDo:).
 
-## [[[[chart_definitions]]]]
+## `[[[[chart_definitions]]]]`
 
-### [[[[[*chart*]]]]]
+### `[[[[[*chart*]]]]]`
 
-#### [[[[[[weewx]]]]]]
+#### _EChart Options_
+
+#### `[[[[[[weewx]]]]]]`
 
 ##### data_binding
 
-#### [[[[[[series]]]]]]
+#### `[[[[[[series]]]]]]`
 
-#### [[[[[[[*observation*]]]]]]]
+#### `[[[[[[[*observation*]]]]]]]`
 
-##### [[[[[[[[weewx]]]]]]]]
+##### _EChart Options_
+
+##### `[[[[[[[[weewx]]]]]]]]`
 
 - data_binding
 - aggregate_type
