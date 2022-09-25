@@ -81,7 +81,6 @@ Each section and chart has its own stanza that is the name of the defined sectio
 This option is on valid in the `forecast` subsection.
 It should be set to `row`
 
-#### data_binding ####
 #### series_type
 
 This option us only valid for `charts`.
