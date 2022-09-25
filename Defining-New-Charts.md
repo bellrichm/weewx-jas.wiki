@@ -6,7 +6,7 @@ WeeWX-jas contains some [basic charts](ToDo:).
 
 ## `[[[[chart_definitions]]]]`
 
-### `[[[[[*chart*]]]]]`
+### `[[[[[chart]]]]]`
 
 #### _EChart Options_
 
@@ -16,7 +16,7 @@ WeeWX-jas contains some [basic charts](ToDo:).
 
 #### `[[[[[[series]]]]]]`
 
-#### `[[[[[[[*observation*]]]]]]]`
+#### `[[[[[[[observation]]]]]]]`
 
 ##### _EChart Options_
 
