@@ -20,7 +20,9 @@ WeeWX-jas contains some [basic charts](ToDo:).
 
 ###### observation
 
-###### data_binding
+###### [[[[[[[[weewx]]]]]]]]
+
+- data_binding
 
 Additional charts can be defined via the `[[[[charts]]]]` option.
 This defines the chart, to use the chart it must be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
