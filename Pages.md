@@ -27,7 +27,7 @@ year and every year/month in the database.
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
 The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
 
-## The `[[[[[*page-name*]]]]]` section
+## The `[[[[[page-name]]]]]` stanza
 
 Each page to be displayed has its own section that is the name of the page.
 It is one of the values listed in the above table.
@@ -69,6 +69,12 @@ The default is `300`.
 
 Adds a date range picker to limit the data displayed.
 This does not change the aggregate interval.
+
+### The `[[[[[[section-name]]]]]]` stanza
+
+Used to include either [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) or
+[charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
+Each section and chart has its own stanza that is the name of the defined section or chart.
 
 #### layout
 

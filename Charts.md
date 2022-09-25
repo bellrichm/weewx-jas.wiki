@@ -1,5 +1,23 @@
 # Charts
 
-<img src="https://github.com/bellrichm/weewx-jas/wiki/images/mem.png" width="300" />
+[Apache ECharts](https://echarts.apache.org/en/index.html) is the charting engine.
+ weewx-jas comes with many predefined charts.
+A few examples are below.
 
-![Chart of memory usage](https://github.com/bellrichm/weewx-jas/wiki/images/mem.png)
+This chart shows multiple data series in a single chart.
+![Outside Temperature](https://github.com/bellrichm/weewx-jas/wiki/images/outTemp.png)
+
+Here is a chart with multiple y-axis charting data with lines and a scatter plot.
+![Outside Humidity](https://github.com/bellrichm/weewx-jas/wiki/images/outHumidity.png)
+
+weewx-jas also has the ability to chart historical data.
+This charts visualizes data across years.
+![Year to Year](https://github.com/bellrichm/weewx-jas/wiki/images/yearToYear.png)
+
+To see the  predefined charts, browse the `[[chart_definitions]]` section of
+[skin.conf](https://github.com/bellrichm/weewx-jas/blob/master/skins/jas/skin.conf).
+Each section under `[[[chart_definitions]]` is a separate chart.
+
+In addition to the predefined charts, it is to [define additional charts](https://github.com/bellrichm/weewx-jas/wiki/Defining-New-Charts)
+
+To display a chart it needs to ge added to a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages#the-pages-section).
