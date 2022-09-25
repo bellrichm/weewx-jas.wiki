@@ -14,13 +14,13 @@ WeeWX-jas contains some [basic charts](ToDo:).
 
 #### [[[[[[series]]]]]]
 
-##### [[[[[[[*name*]]]]]]]
+#### [[[[[[[*name*]]]]]]]
 
-###### [[[[[[[[weewx]]]]]]]]
+##### [[[[[[[[weewx]]]]]]]]
 
-####### observation #######
+###### observation
 
-####### data_binding #######
+###### data_binding
 
 Additional charts can be defined via the `[[[[charts]]]]` option.
 This defines the chart, to use the chart it must be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
