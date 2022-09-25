@@ -110,12 +110,16 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ## The `[[[[thisdate]]]]` section
 
+### data_binding - 
+
 ### The `[[[[[observations]]]]]` section
 
 #### The `[[[[[[observation-name]]]]]]` section
 
 Each section is the name of a WeeWX observation to be displayed.
 The observations are displayed in the order that they are in.
+
+##### data_binding =
 
 ##### type
 
