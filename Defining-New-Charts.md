@@ -14,13 +14,9 @@ WeeWX-jas contains some [basic charts](ToDo:).
 
 #### [[[[[[series]]]]]]
 
-#### [[[[[[[*name*]]]]]]]
+#### [[[[[[[*observation*]]]]]]]
 
 ##### [[[[[[[[weewx]]]]]]]]
-
-###### observation
-
-###### [[[[[[[[weewx]]]]]]]]
 
 - data_binding
 
