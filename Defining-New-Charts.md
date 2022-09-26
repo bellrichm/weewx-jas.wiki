@@ -1,53 +1,126 @@
 # Defining New Charts
 
 WeeWX uses [Apache ECharts](https://echarts.apache.org/en/index.html) to generate the charts.
-Both [reference documentation](https://echarts.apache.org/handbook/en/get-started) exist.
-WeeWX-jas contains some [basic charts](ToDo:).
+A very complete set of [reference documentation](https://echarts.apache.org/handbook/en/get-started) exists.
+WeeWX-jas also contains some [basic charts](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 ## `[[[[chart_definitions]]]]`
 
-### `[[[[[chart]]]]]`
+This section is used to define the additional charts.
+
+### `[[[[[chart name]]]]]`
+
+Each  additional `chart` gets it is own section.
+The section is the name of the chart.
+The additional charts can then be included on any [page](ToDo:).
 
 #### _EChart Options_
 
+With the exception of `series` and `weewx`, options map directly to [EChart configuration options](https://echarts.apache.org/en/option.html).
+So if you wanted to configure the title for the chart, the javascript would look like this.
+
+```
+var option = {
+  title: {
+    left: 'center',
+    text: 'Inside Temperature',
+  }}
+  ```
+
+  And the weewx.conf would look like this.
+
+  ```
+  [[[[chart_definitions]]]]
+      [[[[[inTempChart]]]]]
+          [[[[[[title]]]]]]
+              left = "'center'"
+              text = "'Inside Temperature'"
+```
+
 #### `[[[[[[weewx]]]]]]`
 
-##### data_binding
+The `weewx` section is for options that are used by weewx-jas.
+
+- `data_binding` - Sets the WeeWX data_binding for this chart.
 
 #### `[[[[[[series]]]]]]`
 
-#### `[[[[[[[observation]]]]]]]`
+The `[[[[[[series]]]]]]` option can have `N` subsections.
+Each subsection is a WeeWX observation to be plotted.
+weewx-jas will create the `name` and `data` options for each series.
+
+#### `[[[[[[[observation name]]]]]]]`
 
 ##### _EChart Options_
 
+So if you wanted to configure a series that charted the inTemp observation, the javascript would look like this.
+
+```
+var option = {
+  series: [{
+    type: 'line',
+    smooth: true,
+    symbol: 'none',
+    label: {
+      show: true,
+      fontSize: 20,
+    },
+  } ]}
+```
+
+And the weewx.conf would look like this.
+
+```
+[[[[chart_definitions]]]]
+    [[[[[inTempChart]]]]]
+        [[[[[[series]]]]]]
+            [[[[[[[inTemp]]]]]]]
+                type = "'line'"
+                smooth = true
+                symbol = "'none'"
+                [[[[[[[[label]]]]]]]]
+                    show = true
+                    fontSize = 20
+```
+
 ##### `[[[[[[[[weewx]]]]]]]]`
 
-- data_binding
-- aggregate_type
+The `weewx` section is for options that are used by weewx-jas.
 
-Additional charts can be defined via the `[[[[charts]]]]` option.
-This defines the chart, to use the chart it must be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
-The section under the `[[[[charts]]]]` section is the name of the chart.
-This can be any value.
-Under the chart name, are the ApexChart options.
-With the exception of the `[[[[[[series]]]]]]` option, these map direvtly to the ApexCharts options.
-The `[[[[[[series]]]]]]` option can have `N` subsections.
-Each section is WeeWX observation to be plotted.
-weewx-jas will create the `name` and `data` options for each series.
-A very simple line chart of the `inTemp` observation would look like ths.
+- `data_binding` - Sets the WeeWX data_binding for this observation .
+- `aggregate_type` - Sets the WeeWX aggregate_type for this observation.
+
+Putting it all together, the WeeWX configuration would look like this.
 
 ```
 [StdReport]
     [[jas]]
         [[[Extras]]]
-            [[[[charts]]]]
-                [[[[[inTemp]]]]]
-                    [[[[[[chart]]]]]]
-                        type = "'line'"
-                    [[[[[[dataLabels]]]]]]
-                        enabled = false
-                    [[[[[[xaxis]]]]]]
-                        type = "'datetime'"   
+            [[[[chart_definitions]]]]
+                [[[[[inTempChart]]]]]
+                    [[[[[[title]]]]]]
+                        left = "'center'"
+                        text = "'Inside Temperature'"
                     [[[[[[series]]]]]]
                         [[[[[[[inTemp]]]]]]]
+                            type = "'line'"
+                            smooth = true
+                            symbol = "'none'"
+                            [[[[[[[[label]]]]]]]]
+                                show = true
+                                fontSize = 20
+```
+
+Or using weewx-jas defaults, a simple line chart of `inTemp` and `outTemp` would like lthis.
+
+```
+[StdReport]
+    [[jas]]
+        [[[Extras]]]
+            [[[chart_definitions]]]]
+                [[[[[inTempChart]]]]]
+                    [[[[[[series]]]]]]
+                        [[[[[[[inTemp]]]]]]]
+                        [[[[[[[outTemp]]]]]]]
+
 ```
