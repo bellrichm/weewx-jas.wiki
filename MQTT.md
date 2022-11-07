@@ -44,3 +44,7 @@ Authentication username for this connection.
 ## useSSL
 
 If true, use an SSL Websocket connection.
+
+                [[[[[fields]]]]]
+                    [[[[[[barometer_inHg]]]]]]
+                        name = barometer
