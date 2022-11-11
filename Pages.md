@@ -5,21 +5,21 @@ Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections
 WeeWX-jas has the following pages.
 
 | Name          | Description                                                                   |
-|---------------|-------------------------------------------------------------------------------|
-| day           | Generates charts for the current day. The data is not aggregated.             |
-| last24hours   | Generates charts for the last the last 24 hours. The data is not aggregated.  |
-| yesterday     | Generates charts for the previous day. The data is not aggregated.            |
-| week          | Generates charts for the current week. The data is aggregated by the hour.    |
-| last7days     | Generates charts for previous 7 days. The data is aggregated by the hour.     |
-| month.        | Generates charts for the current month. The data is aggregated by the day.    |
-| last31days    | Generates charts for previous 31 days. The data is aggregated by the day.     |
-| year          | Generates charts for the current year. The data is aggregated by the day.     |
-| last366days   | Generates charts for previous 366 days. The data is aggregated by the day.    |
-| month-archive | Generates charts for a historical month. The data is aggregated by the day.   |
-| yeartoyear    | Generates charts that allow comparing data across multiple years.             |
-| multiyear     | Generates charts that have my;tiple years in the x-axis.                      |
-| year-archive  | Generates charts for a historical year. The data is aggregated by the day.    |
-| debug         | Generates a d4bug page. Most useful for debugging MQTT setup.                 |
+|---------------|----------------------------------------------------------------—----------------|
+| day           | Generates charts for the current day. Chart data is not aggregated.             |
+| last24hours   | Generates charts for the last the last 24 hours. Chart data is not aggregated.  |
+| yesterday     | Generates charts for the previous day. Chart data is not aggregated.            |
+| week          | Generates charts for the current week. Chart data is aggregated by the hour.    |
+| last7days     | Generates charts for previous 7 days. Chart data is aggregated by the hour.     |
+| month.        | Generates charts for the current month. Chart data is aggregated by the day.    |
+| last31days    | Generates charts for previous 31 days. Chart data is aggregated by the day.     |
+| year          | Generates charts for the current year. Chart data is aggregated by the day.     |
+| last366days   | Generates charts for previous 366 days. Chart data is aggregated by the day.    |
+| month-archive | Generates charts for a historical month. Chart data is aggregated by the day.   |
+| yeartoyear    | Generates charts that allow comparing data across multiple years.               |
+| multiyear     | Generates charts that have my;tiple years in the x-axis.                        |
+| year-archive  | Generates charts for a historical year. Chart data is aggregated by the day.    |
+| debug         | Generates a d4bug page. Most useful for debugging MQTT setup.                   |
 
 The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
