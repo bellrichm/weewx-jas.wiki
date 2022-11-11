@@ -4,7 +4,7 @@ Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 WeeWX-jas has the following pages.
 
-| Name          | Description                                                                   |
+| Name          | Description                                                                     |
 |---------------|----------------------------------------------------------------—----------------|
 | day           | Generates charts for the current day. Chart data is not aggregated.             |
 | last24hours   | Generates charts for the last the last 24 hours. Chart data is not aggregated.  |
