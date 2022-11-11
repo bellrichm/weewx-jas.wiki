@@ -43,6 +43,10 @@ This can be a combination of WeeWX `tags`.
 The WeeWX `aggregate_type`.
 The default is not having it set.
 
+##### unit
+A WeeWX `unit`.
+This observation will be converted to this unit.
+
 A configured `current` section would look something like this.
 
 ```
@@ -93,6 +97,10 @@ The default is not set.
 
 ##### data_binding =
 
+##### unit
+A WeeWX `unit`.
+This observation will be converted to this unit.
+
 A configured `minmax` section would look something like this.
 
 ```
@@ -130,6 +138,11 @@ The observations are displayed in the order that they are in.
 
 The WeeWX `aggregate_type`.
 The default is not having it set.
+
+##### unit
+A WeeWX `unit`.
+This observation will be converted to this unit.
+
 A configured `thisdate` section would look something like this.
 
 ```
