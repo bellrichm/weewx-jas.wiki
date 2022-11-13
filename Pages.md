@@ -4,8 +4,8 @@ Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 WeeWX-jas has the following pages.
 
-- Time period:
-- Data ('no' aggregation):
+- Time period: The period of time in which to display the data.
+- Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
 
 Chart
 | Name          | Time period                  | Data ('no' aggregation) | Sum (chart) | Sum (current)     | Min/Max        |
@@ -19,10 +19,10 @@ Chart
 | last31days    | Previous 31 days             | Day average             | Day         | Previous 31 days  | Day            |
 | year          | Current year                 | Day average             | Day         | Current year      | Day            |
 | last366days   | Previous 366 days            | Day average             | Day         | Previous 366 days | Day            |
-| month-archive | Historical month             | Hour average            | Day         | month? | Day            |
-| yeartoyear    | Comparing data between years | Day average             | Day         | ? | Day            |
-| multiyear     | Multiple years in the x-axis | Day average             | Day         | ? | Day            |
-| year-archive  | Historical year              | Day average             | Day         | year? | Day            |
+| month-archive | Historical month             | Hour average            | Day         | Display month     | Day            |
+| yeartoyear    | Comparing data between years | Day average             | Day         | N/A               | Day            |
+| multiyear     | Multiple years in the x-axis | Day average             | Day         | N/A               | Day            |
+| year-archive  | Historical year              | Day average             | Day         | Display year      | Day            |
 
 The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
