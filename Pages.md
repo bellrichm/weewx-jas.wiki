@@ -4,10 +4,6 @@ Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 WeeWX-jas has the following pages.
 
-- Time period: The period of time in which to display the data.
-- Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
-
-Chart
 | Name          | Time period                  | Data ('no' aggregation) | Sum (chart) | Sum (current)     | Min/Max        |
 |---------------|------------------------------|-------------------------|-------------|-------------------|----------------|
 | day           | Current day                  | Archive period          | Hour        | Current day       | Archive period |
@@ -24,7 +20,9 @@ Chart
 | multiyear     | Multiple years in the x-axis | Day average             | Day         | N/A               | Day            |
 | year-archive  | Historical year              | Day average             | Day         | Display year      | Day            |
 
-The year-archive and month-archive are more like a template that will generate a page for every
+- Time period: The period of time from which the data is displayed.
+- Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
+- The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
 
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
