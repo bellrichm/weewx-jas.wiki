@@ -4,22 +4,24 @@ Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 WeeWX-jas has the following pages.
 
-| Name          | Description|
-|---------------|---------------------------------------------------------------------------------|
-| day           | Generates charts for the current day. Chart data is not aggregated. Tabular data that is aggregated, for example summed, will be aggregated by day. |
-| last24hours   | Generates charts for the last the last 24 hours. Chart data is not aggregated.  |
-| yesterday     | Generates charts for the previous day. Chart data is not aggregated.            |
-| week          | Generates charts for the current week. Chart data is aggregated by the hour.    |
-| last7days     | Generates charts for previous 7 days. Chart data is aggregated by the hour.     |
-| month.        | Generates charts for the current month. Chart data is aggregated by the day.    |
-| last31days    | Generates charts for previous 31 days. Chart data is aggregated by the day.     |
-| year          | Generates charts for the current year. Chart data is aggregated by the day.     |
-| last366days   | Generates charts for previous 366 days. Chart data is aggregated by the day.    |
-| month-archive | Generates charts for a historical month. Chart data is aggregated by the day.   |
-| yeartoyear    | Generates charts that allow comparing data across multiple years.               |
-| multiyear     | Generates charts that have my;tiple years in the x-axis.                        |
-| year-archive  | Generates charts for a historical year. Chart data is aggregated by the day.    |
-| debug         | Generates a d4bug page. Most useful for debugging MQTT setup.                   |
+| Name          | Time period                  | Data ('no' aggregation) | Sum  | Min/Max        |
+|---------------|------------------------------|-------------------------|------|----------------|
+| day           | Current day                  | Archive period          | Hour | Archive period |
+| last24hours   | Last 24 hours                | Archive period          | Hour | Archive period |
+| yesterday     | Previous day                 | Archive period          | Hour | Archive period |
+| week          | Current week                 | Hour average            | Day  | Hour           |
+| last7days     | Previous 7 days              | Hour average            | Day  | Hour           |
+| month         | Current month                | Day average             | Day  | Day            |
+| last31days    | Previous 31 days             | Day average             | Day  | Day            |
+| year          | Current year                 | Day average             | Day  | Day            |
+| last366days   | Previous 366 days            | Day average             | Day  | Day            |
+| month-archive | Historical month             | Hour average            | Day  | Day            |
+| yeartoyear    | Comparing data between years | Day average             | Day  | Day            |
+| multiyear     | Multiple years in the x-axis | Day average             | Day  | Day            |
+| year-archive  | Historical year              | Day average             | Day  | Day            |
+
+- Time period:
+- Data ('no' aggregation):
 
 The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database.
