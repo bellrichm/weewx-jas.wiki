@@ -43,6 +43,10 @@ The `weewx` section is for options that are used by weewx-jas.
 
 - `data_binding` - Sets the WeeWX data_binding for this chart.
 
+##### `[[[[[[[yAxis]]]]]]]`
+
+###### `[[[[[[[[index-number]]]]]]]]`
+
 #### `[[[[[[series]]]]]]`
 
 The `[[[[[[series]]]]]]` option can have `N` subsections.
