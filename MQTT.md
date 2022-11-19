@@ -1,50 +1,56 @@
 # `[[[[mqtt]]]]`
 
-## cleanSession
+## cleanSession =
 
 If `true` the client and server persistent state is deleted on successful connect.
 
-## disconnect
+## disconnect =
 
 The number of seconds that the MQTT connection will stay connected (it will be disconnected after this amount).
 The defaukt us not set, meaning there is no 'auto disconnect'.
 
-## enable
+## enable =
 
-## host
+Turns MQTT on or off.
+
+## host =
 
 The MQTT server. The default is localhost.
 
-## keepAliveInterval
+## keepAliveInterval =
 
 Maximum period in seconds allowed between communications with the broker. The default is 60.
 
-## password
+## password =
 
 Authentication password for this connection.
 
-## port
+## port =
 
 The port to connect to. The default is 1883.
 
-## reconnect
+## reconnect =
 
 Sets whether the client will automatically attempt to reconnect to the server if the connection is lost.
 
-## timeout
+## timeout=
 
 If the connect has not succeeded within this number of seconds, it is deemed to have failed.
 
-## topic
+## topic =
 
-## username
+The topic to subscribe to.
+
+## username =
 
 Authentication username for this connection.
 
-## useSSL
+## useSSL =
 
 If true, use an SSL Websocket connection.
 
-                [[[[[fields]]]]]
-                    [[[[[[barometer_inHg]]]]]]
-                        name = barometer
+##  `[[[[[fields]]]]]`
+
+### `[[[[[[field-name]]]]]]`
+                        
+#### name =
