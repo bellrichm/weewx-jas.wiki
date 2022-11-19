@@ -17,7 +17,9 @@ Note: It does matter what content of page is clicked on. Usually a blank portion
 ![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveStart.png)
 
 3. Ensure that "Webpage, complete" is selected.
+![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveType.png)
 4. A file and and a directory of files will be downloaded. For convenience, zip these into a single file. 
+![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveFiles.png)
 
 Once the necessary information is gathered, 
 [open an issue](https://github.com/bellrichm/weewx-jas/issues/new),
