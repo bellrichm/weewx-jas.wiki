@@ -14,6 +14,7 @@ The following javascript libraries are used in addition to Apache ECharts.
 Highly configurable.
 
 Does not require a web server.
+
 [Example](https://bellrichm.org/weather/#)
 
 ## Prerequisites
