@@ -8,7 +8,7 @@ WeeWX-jas also contains some [basic charts](https://github.com/bellrichm/weewx-j
 
 This section is used to define the additional charts.
 
-### `[[[[[chart name]]]]]`
+### `[[[[[chart-name]]]]]`
 
 Each  additional `chart` gets it is own section.
 The section is the name of the chart.
@@ -53,7 +53,7 @@ The `[[[[[[series]]]]]]` option can have `N` subsections.
 Each subsection is a WeeWX observation to be plotted.
 weewx-jas will create the `name` and `data` options for each series.
 
-#### `[[[[[[[observation name]]]]]]]`
+#### `[[[[[[[observation-name]]]]]]]`
 
 ##### _EChart Options_
 
