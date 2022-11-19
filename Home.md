@@ -11,6 +11,9 @@ The following javascript libraries are used in addition to Apache ECharts.
 
 ## Description
 
+Highly configurable.
+Does not require a web server.
+
 ## Prerequisites
 
 - WeeWX 4.6 or higher
