@@ -4,20 +4,9 @@ WeeWX uses [Apache ECharts](https://echarts.apache.org/en/index.html) to generat
 A very complete set of [reference documentation](https://echarts.apache.org/handbook/en/get-started) exists.
 WeeWX-jas also contains some [basic charts](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
-## `[[[[chart_definitions]]]]`
-
-This section is used to define the additional charts.
-
-### `[[[[[chart-name]]]]]`
-
-Each  additional `chart` gets it is own section.
-The section is the name of the chart.
-The additional charts can then be included on any [page](ToDo:).
-
-#### _EChart Options_
-
 With the exception of `series` and `weewx`, options map directly to [EChart configuration options](https://echarts.apache.org/en/option.html).
-So if you wanted to configure the title for the chart, the javascript would look like this.
+Specifically, objects ({}) in the echart configuration map to sections ([]) in the weewx.conf.
+So if you wanted to configure the title for the chart, the echart configuration  would look like this.
 
 ```
 var option = {
@@ -36,6 +25,19 @@ var option = {
               left = "'center'"
               text = "'Inside Temperature'"
 ```
+
+## `[[[[chart_definitions]]]]`
+
+This section is used to define the additional charts.
+
+### `[[[[[chart-name]]]]]`
+
+Each  additional `chart` gets it is own section.
+The section is the name of the chart.
+The additional charts can then be included on any [page](ToDo:).
+
+#### _EChart Options_
+
 
 #### `[[[[[[weewx]]]]]]`
 
