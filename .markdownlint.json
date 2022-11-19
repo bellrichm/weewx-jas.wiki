@@ -3,6 +3,7 @@
         "line_length": 150,
         "code_blocks": false
     },
+    "md024": false,
     "md040": false,
     "md046": false
 }
