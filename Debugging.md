@@ -4,12 +4,13 @@ There are two places that weewx-jas may encounter problems, generating the web c
 
 ## Debugging content generation
 
-This requires the 'traditional' information, the weewx.conf and a good log file to debug. 
+This requires the 'traditional' information, the weewx.conf and a good log file to debug.
 See [Help! Posting to weewx user](https://github.com/weewx/weewx/wiki/Help!-Posting-to-weewx-user) for information on capturing the log.
 
 ## Debugging display issues
 
 The easiest way is to provide the url to weewx-jas. The next easiest way is to provide the web content. This is easily done by following these steps
+
 1. Navigate to the 'page' that has the problem.
 2. Right click on the page and select, "Save as"
 
@@ -18,13 +19,14 @@ Note: It does matter what content of page is clicked on. Usually a blank portion
 
 3. Ensure that "Webpage, complete" is selected.
 ![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveType.png)
-4. A file and and a directory of files will be downloaded. For convenience, zip these into a single file. 
+4. A file and and a directory of files will be downloaded. For convenience, zip these into a single file.
 ![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveFiles.png)
 
-Once the necessary information is gathered, 
+Once the necessary information is gathered,
 [open an issue](https://github.com/bellrichm/weewx-jas/issues/new),
 [start a discussion in github](https://github.com/bellrichm/weewx-jas/discussions/new),
 or [post on WeeWX google group](https://groups.google.com/g/weewx-user).
 
 ## Going it alone
+
 Todo - document jas logging facility

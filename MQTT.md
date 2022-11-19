@@ -49,12 +49,12 @@ Authentication username for this connection.
 
 If true, use an SSL Websocket connection.
 
-##  `[[[[[fields]]]]]`
+## `[[[[[fields]]]]]`
 
 ### `[[[[[[field-name]]]]]]`
 
 The name of the observation in the MQTT payload.
-                        
+
 #### name =
 
 The WeeWX name.

@@ -6,15 +6,15 @@ When `true`, the user can select the language to use.
 
 **Experimental**
 
-## bootstrap_version = 
+## bootstrap_version =
 
 The version of the bootstrap library to use. Normally this should not be changed.
 
-## data_binding = 
+## data_binding =
 
 The default WeeWX database binding for weewx-jas to use.
 
-## date_picker_version = 
+## date_picker_version =
 
 The version of the vanilla-datetimerange-picker library to use. Normally this should not be changed.
 
@@ -25,6 +25,7 @@ The version of the echarts library to use. Normally this should not be changed>
 ## jas_debug_level =
 
 Controls logging to the browser’s console.
+
 1. debug/verbose and higher
 2. info and higher
 3. warn and higher (default)
@@ -33,13 +34,13 @@ Controls logging to the browser’s console.
 ## landing_page =
 
 The name of the ‘page’ to display when weewx-jas is first displayed.
-If not set or set to an invalid page, the ‘first’ page in the navbar is used. 
+If not set or set to an invalid page, the ‘first’ page in the navbar is used.
 
 ## momentjs_version =
 
 The version of the mqtt library to use. Normally this should not be changed.
 
-## paho_mqtt_version = 
+## paho_mqtt_version =
 
 The version of the mqtt library to use. Normally this should not be changed.
 
@@ -47,7 +48,7 @@ The version of the mqtt library to use. Normally this should not be changed.
 
 The version of the popper library to use. Normally this should not be changed>
 
-## use_browser_language_preference = 
+## use_browser_language_preference =
 
 When `true`, weewx-jas uses the browser’s language preferences to determine the language to use.
 For more information see, https://www.w3.org/International/questions/qa-lang-priorities#changing
