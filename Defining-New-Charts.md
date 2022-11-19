@@ -41,11 +41,15 @@ var option = {
 
 The `weewx` section is for options that are used by weewx-jas.
 
-- `data_binding` - Sets the WeeWX data_binding for this chart.
+data_binding = Sets the WeeWX data_binding for this chart.
+
+title =
 
 ##### `[[[[[[[yAxis]]]]]]]`
 
 ###### `[[[[[[[[index-number]]]]]]]]`
+
+####### _EChart Options_
 
 #### `[[[[[[series]]]]]]`
 
@@ -54,6 +58,12 @@ Each subsection is a WeeWX observation to be plotted.
 weewx-jas will create the `name` and `data` options for each series.
 
 #### `[[[[[[[observation-name]]]]]]]`
+
+aggregate_type  =
+
+data_binding =
+
+observation =
 
 ##### _EChart Options_
 
