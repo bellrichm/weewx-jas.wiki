@@ -1,1 +1,23 @@
 # Debugging
+
+There are two places that weewx-jas may encounter problems, generating the web content and running the web countent.
+
+## Debugging content generation
+
+This requires the 'traditional' information, the weewx.conf and a good log file to debug. 
+See [Help! Posting to weewx user](https://github.com/weewx/weewx/wiki/Help!-Posting-to-weewx-user) for information on capturing the log.
+
+## Debugging display issues
+
+The easiest way is to provide the url to weewx-jas. The next easiest way is to provide the web content. This is easily done by following these steps
+1. Navigate to the 'page' that has the problem.
+2. Right click on the page and select, "Save as"
+Note: It does matter what content of page is clicked on. Usually a blank portion of the navbar works.
+3. Ensure that "Webpage, complete" is selected.
+4. A file and and a directory of files will be downloaded. For convenience, zip these into a single file. 
+
+Once the necessary information is gathered, 
+[open an issue](https://github.com/bellrichm/weewx-jas/issues/new),
+[start a discussion in github](https://github.com/bellrichm/weewx-jas/discussions/new),
+or [post on WeeWX google group](https://groups.google.com/g/weewx-user).
+
