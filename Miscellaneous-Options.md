@@ -12,6 +12,8 @@ The version of the bootstrap library to use. Normally this should not be changed
 
 ## data_binding = 
 
+The default WeeWX database binding for weewx-jas to use.
+
 ## date_picker_version = 
 
 The version of the vanilla-datetimerange-picker library to use. Normally this should not be changed.
