@@ -30,6 +30,9 @@ Controls logging to the browser’s console.
 
 ## landing_page =
 
+The name of the ‘page’ to display when weewx-jas is first displayed.
+If not set or set to an invalid page, the ‘first’ page in the navbar is used. 
+
 ## momentjs_version =
 
 The version of the mqtt library to use. Normally this should not be changed.
