@@ -7,14 +7,14 @@ Sections display information other than charts and can included on any [page](ht
 
 This section is used to display the current value of WeeWX observations.
 
-### observation =
-
-An observation can be displayed more promimently by setting `observation =` to the desired observation.
-
 ### header_max_decimals =
 
 The maximum number of decimals to display for the 'header' observation.
 The default is not set.
+
+### observation =
+
+An observation can be displayed more promimently by setting `observation =` to the desired observation.
 
 ### The `[[[[[observations]]]]]` section
 
@@ -22,6 +22,7 @@ The default is not set.
 
 Each section is the name of a WeeWX observation to be displayed.
 The observations are displayed in the order that they are in.
+
 #### max_decimals =
 
 The maximum number of decimals to display for this observation.
@@ -39,6 +40,7 @@ The WeeWX `aggregate_type`.
 The default is not having it set.
 
 ##### unit =
+
 A WeeWX `unit`.
 This observation will be converted to this unit.
 
@@ -50,8 +52,11 @@ A configured `current` section would look something like this.
         [[[Extras]]]
             [[[[current]]]]
                 observation = outTemp
+                max_decimals = 2
                 [[[[[observations]]]]]
-                    [[[[[[outTemp]]]]]]
+                    [[[[[[rain]]]]]]
+                        mqtt = false
+                        type = sum
                     [[[[[[heatindex]]]]]]
                     [[[[[[windchill]]]]]]
                     [[[[[[dewpoint]]]]]]
@@ -78,6 +83,8 @@ Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
 
 ### data_binding =
 
+The WeeWX data_binding for the `minmax` section.
+
 ### The `[[[[[observations]]]]]` section
 
 #### The `[[[[[[observation-name]]]]]]` section
@@ -85,14 +92,17 @@ Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
 Each section is the name of a WeeWX observation to be displayed.
 The observations are displayed in the order that they are in.
 
+##### data_binding =
+
+The WeeWX data_binding for this observation.
+
 #### max_decimals =
 
 The maximum number of decimals to display for this observation.
 The default is not set.
 
-##### data_binding =
-
 ##### unit =
+
 A WeeWX `unit`.
 This observation will be converted to this unit.
 
@@ -103,8 +113,12 @@ A configured `minmax` section would look something like this.
     [[jas]]
         [[[Extras]]]
             [[[[minmax]]]]
+                data_binding = alternate_binding_one
                 [[[[[observations]]]]]
                     [[[[[[outTemp]]]]]]
+                        data_binding = alternate_binding_two
+                        max_decimals = 2
+                        unit = degree_C
                     [[[[[[heatindex]]]]]]
                     [[[[[[windchill]]]]]]
                     [[[[[[dewpoint]]]]]]
@@ -120,6 +134,8 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ### data_binding =
 
+The WeeWX data_binding gor `thisdate` section.
+
 ### The `[[[[[observations]]]]]` section
 
 #### The `[[[[[[observation-name]]]]]]` section
@@ -129,12 +145,15 @@ The observations are displayed in the order that they are in.
 
 ##### data_binding =
 
+The WeeWX data_binding for this observation.
+
 ##### type =
 
 The WeeWX `aggregate_type`.
 The default is not having it set.
 
 ##### unit =
+
 A WeeWX `unit`.
 This observation will be converted to this unit.
 
@@ -145,40 +164,14 @@ A configured `thisdate` section would look something like this.
     [[jas]]
         [[[Extras]]]
             [[[[thisdate]]]]
+                data_binding = alternate_binding_one
                 [[[[[observations]]]]]
                     [[[[[[outTemp]]]]]]
+                        data_binding = alternate_binding_two
+                        max_decimals = 2
+                        unit = degree_C
                     [[[[[[heatindex]]]]]]
                     [[[[[[windchill]]]]]]
                     [[[[[[dewpoint]]]]]]
                     [[[[[[outHumidity]]]]]]  
-```
-
-```
-[StdReport]
-    [[jas]]
-        [[[Extras]]]
-            client_id = REPLACE_ME
-            client_secret = REPLACE_ME
-             
-            [[[[current]]]]
-                observation = outTemp
-                [[[[[observations]]]]]
-                    [[[[[[outTemp]]]]]]
-                    
-            [[[[minmax]]]]
-                [[[[[observations]]]]]
-                    [[[[[[outTemp]]]]]]
-                    
-            [[[[thisdate]]]]
-                [[[[[observations]]]]]
-                    [[[[[[outTemp]]]]]]
-                    
-            [[[[pages]]]]
-                [[[[[day]]]]]
-                    [[[[[[current]]]]]]
-                    [[[[[[minmax]]]]]]
-                    [[[[[[forecast]]]]]]
-                    [[[[[[radar]]]]]]
-                [[[[[year]]]]] 
-                    [[[[[[thisdate]]]]]]
 ```
