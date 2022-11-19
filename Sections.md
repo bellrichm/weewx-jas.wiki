@@ -7,11 +7,11 @@ Sections display information other than charts and can included on any [page](ht
 
 This section is used to display the current value of WeeWX observations.
 
-### observation
+### observation =
 
 An observation can be displayed more promimently by setting `observation =` to the desired observation.
 
-### header_max_decimals
+### header_max_decimals =
 
 The maximum number of decimals to display for the 'header' observation.
 The default is not set.
@@ -27,23 +27,18 @@ The observations are displayed in the order that they are in.
 The maximum number of decimals to display for this observation.
 The default is not set.
 
-#### mqtt
+#### mqtt =
 
 When set to false the observation will not be updated from the MQTT message.
 This is useful for observations that are 'summed', like rain and ET.
 The default is `True`.
 
-##### suffix
-
-Additional text to be appended to the observation value.
-This can be a combination of WeeWX `tags`.
-
-##### type
+##### type =
 
 The WeeWX `aggregate_type`.
 The default is not having it set.
 
-##### unit
+##### unit =
 A WeeWX `unit`.
 This observation will be converted to this unit.
 
@@ -90,14 +85,14 @@ Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
 Each section is the name of a WeeWX observation to be displayed.
 The observations are displayed in the order that they are in.
 
-#### max_decimals
+#### max_decimals =
 
 The maximum number of decimals to display for this observation.
 The default is not set.
 
 ##### data_binding =
 
-##### unit
+##### unit =
 A WeeWX `unit`.
 This observation will be converted to this unit.
 
@@ -123,7 +118,7 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ## The `[[[[thisdate]]]]` section
 
-### data_binding - 
+### data_binding =
 
 ### The `[[[[[observations]]]]]` section
 
@@ -134,12 +129,12 @@ The observations are displayed in the order that they are in.
 
 ##### data_binding =
 
-##### type
+##### type =
 
 The WeeWX `aggregate_type`.
 The default is not having it set.
 
-##### unit
+##### unit =
 A WeeWX `unit`.
 This observation will be converted to this unit.
 
