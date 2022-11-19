@@ -58,6 +58,7 @@ A configured `current` section would look something like this.
                         mqtt = false
                         type = sum
                     [[[[[[heatindex]]]]]]
+                        max_decimals = 2
                         unit = degree_C
                     [[[[[[windchill]]]]]]
                     [[[[[[dewpoint]]]]]]
