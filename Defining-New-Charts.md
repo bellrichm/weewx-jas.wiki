@@ -54,7 +54,7 @@ title =
 
 ####### _EChart Options_
 
-Any valid [yAxis option and sub-option(s)](https://echarts.apache.org/en/option.html).
+Any valid [yAxis option and sub-option(s)](https://echarts.apache.org/en/option.html#yAxis).
 
 #### `[[[[[[series]]]]]]`
 
@@ -71,6 +71,8 @@ data_binding =
 observation =
 
 ##### _EChart Options_
+
+Any valid [series option and sub-option(s)](https://echarts.apache.org/en/option.html#series).
 
 ##### `[[[[[[[[weewx]]]]]]]]`
 
