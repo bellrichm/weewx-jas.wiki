@@ -1,6 +1,13 @@
 # weewx-jas (Just Another Skin)
 
-This skin uses [ApexCharts](https://apexcharts.com/) for charting the data and [Bootstrap](https://getbootstrap.com/) for controlling the layout.
+A WeeWX skin that uses [Apache ECharts](https://echarts.apache.org/en/index.html) to chart the data.
+The following javascript libraries are used in addition to Apache ECharts.
+
+- [bootstrap](https://getbootstrap.com/)
+- [moment](https://momentjs.com/)
+- [pahoo-mqtt](https://www.eclipse.org/paho/index.php?page=clients/js/index.php).
+- [popper](https://popper.js.org/)
+- [vanilla-datetimerange-picker](https://github.com/alumuko/vanilla-datetimerange-picker)
 
 ## Description
 
