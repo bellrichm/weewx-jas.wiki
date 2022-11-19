@@ -15,6 +15,6 @@ This skin uses [ApexCharts](https://apexcharts.com/) for charting the data and [
 
 ## Manual Instalation
 
-## Getting Help
+Why? Just use [wee_extension](https://github.com/bellrichm/weewx-jas#installation). But if you must, [read on](https://github.com/bellrichm/weewx-jas/wiki/Manual-Installation).
 
 Inspired by [neowx-material](https://neoground.com/projects/neowx-material)
