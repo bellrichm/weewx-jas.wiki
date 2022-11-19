@@ -22,7 +22,7 @@ The default is not set.
 
 Each section is the name of a WeeWX observation to be displayed.
 The observations are displayed in the order that they are in.
-#### max_decimals
+#### max_decimals =
 
 The maximum number of decimals to display for this observation.
 The default is not set.
