@@ -38,7 +38,7 @@ The additional charts can then be included on any [page](ToDo:).
 
 #### _EChart Options_
 
-Any valid [EChart option and sub-option](https://echarts.apache.org/en/option.html)
+Any valid [EChart option and sub-option(s)](https://echarts.apache.org/en/option.html).
 
 
 #### `[[[[[[weewx]]]]]]`
