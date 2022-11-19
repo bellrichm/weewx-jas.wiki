@@ -11,6 +11,20 @@ This skin uses [ApexCharts](https://apexcharts.com/) for charting the data and [
 
 ## Installation Notes
 
+Because there are [multiple methods to install WeeWX](http://weewx.com/docs/usersguide.htm#installation_methods), location of files can vary.
+See [where to find things](http://weewx.com/docs/usersguide.htm#Where_to_find_things)
+in the WeeWX [User's Guide](http://weewx.com/docs/usersguide.htm") for the definitive information.
+The following symbolic names are used to define the various locations:
+
+- *$DOWNLOAD_ROOT* - The directory containing the downloaded *weewx-jas* extension.
+- *$BIN_ROOT* - The directory where WeeWX executables are located.
+- *$CONFIG_ROOT* - The directory where the configuration (typically, weewx.conf) is located.
+
+The notation vX.Y.Z designates the version being installed.
+X.Y.Z is the release.
+
+Prior to making any updates/changes, always make a backup.
+
 ## Installation
 
 ## Manual Instalation
