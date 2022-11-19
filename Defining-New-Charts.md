@@ -72,36 +72,6 @@ observation =
 
 ##### _EChart Options_
 
-So if you wanted to configure a series that charted the inTemp observation, the javascript would look like this.
-
-```
-var option = {
-  series: [{
-    type: 'line',
-    smooth: true,
-    symbol: 'none',
-    label: {
-      show: true,
-      fontSize: 20,
-    },
-  } ]}
-```
-
-And the weewx.conf would look like this.
-
-```
-[[[[chart_definitions]]]]
-    [[[[[inTempChart]]]]]
-        [[[[[[series]]]]]]
-            [[[[[[[inTemp]]]]]]]
-                type = "'line'"
-                smooth = true
-                symbol = "'none'"
-                [[[[[[[[label]]]]]]]]
-                    show = true
-                    fontSize = 20
-```
-
 ##### `[[[[[[[[weewx]]]]]]]]`
 
 The `weewx` section is for options that are used by weewx-jas.
