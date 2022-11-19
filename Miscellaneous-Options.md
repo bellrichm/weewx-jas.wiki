@@ -1,31 +1,44 @@
 # `[[[Extras]]]`
 
-## jas_debug_level
+## allow_user_language_selection =
 
-            # controls logging in the browser console
-            # 1: debug/verbose and higher
-            # 2: info and higher
-            # 3: warn and higher (default)
-            # 4: error and higher
+## bootstrap_version = 
 
-## use_browser_language_preference
+The version of the bootstrap library to use. Normally this should not be changed.
+
+## data_binding = 
+
+## date_picker_version = 
+
+The version of the vanilla-datetimerange-picker library to use. Normally this should not be changed.
+
+## echarts_version =
+
+The version of the echarts library to use. Normally this should not be changed>
+
+## jas_debug_level =
+
+Controls logging to the browser’s console.
+1. debug/verbose and higher
+2. info and higher
+3. warn and higher (default)
+4. error and higher
+
+## landing_page =
+
+## momentjs_version =
+
+The version of the mqtt library to use. Normally this should not be changed.
+
+## paho_mqtt_version = 
+
+The version of the mqtt library to use. Normally this should not be changed.
+
+## popperjs_core_version =
+
+The version of the popper library to use. Normally this should not be changed>
+
+## use_browser_language_preference = 
 
 https://www.w3.org/International/questions/qa-lang-priorities#changing
 
-## allow_user_language_selection
-
-## data_binding
-
-## landing_page
-
-## bootstrap_version
-
-## paho_mqtt_version
-
-## momentjs_version
-
-## popperjs_core_version
-
-## date_picker_version
-
-## echarts_version
