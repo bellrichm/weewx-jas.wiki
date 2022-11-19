@@ -12,8 +12,10 @@ See [Help! Posting to weewx user](https://github.com/weewx/weewx/wiki/Help!-Post
 The easiest way is to provide the url to weewx-jas. The next easiest way is to provide the web content. This is easily done by following these steps
 1. Navigate to the 'page' that has the problem.
 2. Right click on the page and select, "Save as"
-![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveStart.jpg)
+
 Note: It does matter what content of page is clicked on. Usually a blank portion of the navbar works.
+![Save as](https://raw.githubusercontent.com/wiki/bellrichm/weewx-jas/images/saveStart.png)
+
 3. Ensure that "Webpage, complete" is selected.
 4. A file and and a directory of files will be downloaded. For convenience, zip these into a single file. 
 
