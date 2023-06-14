@@ -41,13 +41,13 @@ The order of the [[[[[*page*]]]]] sections is the order the pages will be displa
 Each page to be displayed has its own section that is the name of the page.
 It is one of the values listed in the above table.
 
-### delay_seconds
+### delay_seconds =
 
 The time to wait after the interval has reached before reloading the page.
 This gives WeeWX time to generate the data.
 The default is `60`.
 
-### enable
+### enable =
 
 When set to `false`, the page will not be displayed
 
@@ -57,24 +57,24 @@ When set to `false`, the page will not be displayed
 
 primary/secondary
 
-### mqtt
+### mqtt =
 
 Controls if page sections are updated with MQTT data.
 
-### reload
+### reload = 
 
 When true, adds code to automatically reload the page.
 The default is `false`.
 
 ### start
 
-### wait_seconds
+### wait_seconds = 
 
 The interval to reload the page.
 A setting of 300 means the page will reload on the hour, five minutes after, 10 minutes after, etc.
 The default is `300`.
 
-### zoomControl
+### zoomControl = 
 
 Adds a date range picker to limit the data displayed.
 This does not change the aggregate interval.
@@ -85,12 +85,12 @@ Used to include either [sections](https://github.com/bellrichm/weewx-jas/wiki/Se
 [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 Each section and chart has its own stanza that is the name of the defined section or chart.
 
-#### layout
+#### layout = 
 
 This option is on valid in the `forecast` subsection.
 It should be set to `row`
 
-#### series_type
+#### series_type = 
 
 This option us only valid for `charts`.
 The only valid value is `mqtt`
