@@ -26,7 +26,12 @@ WeeWX-jas has the following pages.
 - The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database. Theses pages must have `navbar = primary`.
 
+## filename = 
+
+The name of a cheetah include file that will be used to generate the ‘about’ page. Note, this is only valid in the about page section.
+
 ## layout = 
+The name of a cheetah include file that will change the layout of all pages except the ‘about’ page.
 
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
 The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
