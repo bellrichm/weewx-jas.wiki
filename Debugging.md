@@ -1,6 +1,6 @@
 # Debugging
 
-There are two places that weewx-jas may encounter problems, generating the web content and running the web countent.
+There are two places that weewx-jas may encounter problems, generating the web content and running the web content.
 
 ## Debugging content generation
 
