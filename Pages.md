@@ -6,6 +6,7 @@ WeeWX-jas has the following pages.
 
 | Name          | Time period                  | Data ('no' aggregation) | Sum (chart) | Sum (current)     | Min/Max        |
 |---------------|------------------------------|-------------------------|-------------|-------------------|----------------|
+| about         | N/A                          | N/A                     | N/A         | N/A               | N/A            |
 | day           | Current day                  | Archive period          | Hour        | Current day       | Archive period |
 | last24hours   | Last 24 hours                | Archive period          | Hour        | Last 24 hours     | Archive period |
 | yesterday     | Previous day                 | Archive period          | Hour        | Previous day      | Archive period |
@@ -16,9 +17,9 @@ WeeWX-jas has the following pages.
 | year          | Current year                 | Day average             | Day         | Current year      | Day            |
 | last366days   | Previous 366 days            | Day average             | Day         | Previous 366 days | Day            |
 | month-archive | Historical month             | Hour average            | Day         | Display month     | Day            |
+| year-archive  | Historical year              | Day average             | Day         | Display year      | Day            |
 | yeartoyear    | Comparing data between years | Day average             | Day         | N/A               | Day            |
 | multiyear     | Multiple years in the x-axis | Day average             | Day         | N/A               | Day            |
-| year-archive  | Historical year              | Day average             | Day         | Display year      | Day            |
 
 - Time period: The period of time from which the data is displayed.
 - Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
