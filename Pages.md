@@ -23,7 +23,9 @@ WeeWX-jas has the following pages.
 - Time period: The period of time from which the data is displayed.
 - Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
 - The year-archive and month-archive are more like a template that will generate a page for every
-year and every year/month in the database.
+year and every year/month in the database. Theses pages must have `navbar = primary`.
+
+## layout = 
 
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
 The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
@@ -45,9 +47,9 @@ When set to `false`, the page will not be displayed
 
 ### end
 
-### in_navbar
+### navbar
 
-Controls if the page shows in the navigation bar.
+primary/secondary
 
 ### mqtt
 
