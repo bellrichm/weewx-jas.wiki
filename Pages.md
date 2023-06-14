@@ -51,7 +51,9 @@ The default is `60`.
 
 When set to `false`, the page will not be displayed
 
-### end
+### end = 
+
+For charts that display multiple years of data, controls the ending year to display.
 
 ### navbar
 
@@ -66,7 +68,9 @@ Controls if page sections are updated with MQTT data.
 When true, adds code to automatically reload the page.
 The default is `false`.
 
-### start
+### start = 
+
+For charts that display multiple years of data, controls the starting year to display.
 
 ### wait_seconds = 
 
