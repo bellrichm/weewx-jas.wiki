@@ -58,6 +58,6 @@ The version of the popper library to use. Normally this should not be changed>
 When `true`, weewx-jas uses the browser’s language preferences to determine the language to use.
 For more information see, https://www.w3.org/International/questions/qa-lang-priorities#changing
 
-## themes = 
-
 **Experimental**
+
+## themes = 
