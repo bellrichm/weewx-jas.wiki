@@ -1,7 +1,7 @@
 # Sections
 
 A weewx-jas [page](https://github.com/bellrichm/weewx-jas/wiki/Pages) consists of [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts) and sections.
-Sections display information other than charts and can included on any [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
+Sections display information other than charts and can be included on any [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 ## The `[[[[current]]]]` section
 
@@ -68,7 +68,7 @@ A configured `current` section would look something like this.
 ## The `[[[[forecast]]]]` section
 
 WeeWX-jas uses [Aeris](https://www.aerisweather.com) for its forecast information.
-There is no configuration, but the `client_id =` and `client_secret =` must be set and then included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
+There is no configuration, but the `client_id =` and `client_secret =` must be set and then `[[[[forecast]]]]`  should be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 ```
 [StdReport]
@@ -81,7 +81,7 @@ There is no configuration, but the `client_id =` and `client_secret =` must be s
 ## The `[[[[minmax]]]]` section
 
 This section is used to display the min/max value of WeeWX observations.
-Each observation to be displayed is 'listed' below the `[[[[minmax]]]]` setting.
+Each observation to be displayed is a section within the `[[[[minmax]]]]` setting.
 
 ### data_binding =
 
@@ -136,7 +136,7 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ### data_binding =
 
-The WeeWX data_binding gor `thisdate` section.
+The WeeWX data_binding for `thisdate` section.
 
 ### The `[[[[[observations]]]]]` section
 
