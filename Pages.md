@@ -55,9 +55,11 @@ When set to `false`, the page will not be displayed
 
 For charts that display multiple years of data, controls the ending year to display.
 
-### navbar
+### navbar =
 
-primary/secondary
+Valid values are, `primary` or `secondary`.
+When set to `primary`, the page is placed directly in the navbar. 
+When set to `secondary`, the page is placed in a `more` dropdown in the navbar.
 
 ### mqtt =
 
