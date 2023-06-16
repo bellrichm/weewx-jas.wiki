@@ -91,12 +91,12 @@ Each section and chart has its own stanza that is the name of the defined sectio
 
 #### layout = 
 
-This option is on valid in the `forecast` subsection.
+This option is only valid in the `forecast` subsection.
 It should be set to `row`
 
 #### series_type = 
 
-This option us only valid for `charts`.
+This option is only valid for `charts`.
 The only valid value is `mqtt`
 When set to `mqtt`, the chart updates with mqtt data.
 
