@@ -46,7 +46,8 @@ The `weewx` section is for options that are used by weewx-jas.
 
 data_binding = Sets the WeeWX data_binding for this chart.
 
-title =
+title = Sets the title for this chart. 
+If not set, the variable `’chart-name’_title` in the `lang` files can be used to set the title.
 
 ##### `[[[[[[[yAxis]]]]]]]`
 
