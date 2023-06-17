@@ -3,7 +3,6 @@
 ## allow_user_language_selection =
 
 When `true`, the user can select the language to use.
-
 **Experimental**
 
 ## bootstrap_version =
@@ -11,6 +10,7 @@ When `true`, the user can select the language to use.
 The version of the bootstrap library to use. Normally this should not be changed.
 
 ## bootstrap_icons_version =
+
 The version of the bootstrap icons to use. Normally this should not be changed.
 
 ## css_override =
@@ -59,10 +59,8 @@ The version of the popper library to use. Normally this should not be changed>
 
 When `true`, weewx-jas uses the browser’s language preferences to determine the language to use.
 For more information see, https://www.w3.org/International/questions/qa-lang-priorities#changing
-
 **Experimental**
 
-## themes = 
+## themes =
 
 Valid values are, `light` or `dark`. This designates the default theme.
-

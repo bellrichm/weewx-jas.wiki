@@ -26,11 +26,12 @@ WeeWX-jas has the following pages.
 - The year-archive and month-archive are more like a template that will generate a page for every
 year and every year/month in the database. Theses pages must have `navbar = primary`.
 
-## filename = 
+## filename =
 
 The name of a cheetah include file that will be used to generate the ‘about’ page. Note, this is only valid in the about page section.
 
-## layout = 
+## layout =
+
 The name of a cheetah include file that will change the layout of all pages except the ‘about’ page.
 
 The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
@@ -51,36 +52,36 @@ The default is `60`.
 
 When set to `false`, the page will not be displayed
 
-### end = 
+### end =
 
 For charts that display multiple years of data, controls the ending year to display.
 
 ### navbar =
 
 Valid values are, `primary` or `secondary`.
-When set to `primary`, the page is placed directly in the navbar. 
+When set to `primary`, the page is placed directly in the navbar.
 When set to `secondary`, the page is placed in a `more` dropdown in the navbar.
 
 ### mqtt =
 
 Controls if page sections are updated with MQTT data.
 
-### reload = 
+### reload =
 
 When true, adds code to automatically reload the page.
 The default is `false`.
 
-### start = 
+### start =
 
 For charts that display multiple years of data, controls the starting year to display.
 
-### wait_seconds = 
+### wait_seconds =
 
 The interval to reload the page.
 A setting of 300 means the page will reload on the hour, five minutes after, 10 minutes after, etc.
 The default is `300`.
 
-### zoomControl = 
+### zoomControl =
 
 Adds a date range picker to limit the data displayed.
 This does not change the aggregate interval.
@@ -91,12 +92,12 @@ Used to include either [sections](https://github.com/bellrichm/weewx-jas/wiki/Se
 [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 Each section and chart has its own stanza that is the name of the defined section or chart.
 
-#### layout = 
+#### layout =
 
 This option is only valid in the `forecast` subsection.
 It should be set to `row`
 
-#### series_type = 
+#### series_type =
 
 This option is only valid for `charts`.
 The only valid value is `mqtt`
