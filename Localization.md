@@ -1,0 +1,55 @@
+# Localization
+
+Because weewx-jas allows the end user to select the language, it does not leverage WeeWX's translation infrastructure.
+As much as possible, weewx-jas does use the same constructs as outline in the [customization guide](https://weewx.com/docs/latest/customizing.htm#localization).
+The base internationalization is in the appropriate `lang` files.
+Because charts can be added to a weewx-jas installation, additional text might need to be translated. This could be additional titles, labels, etc.
+These additional translations could be added to the `lang` files, but then they would be overwritten when the skin is updated.
+To get around this, weewx-jas defines a location in weewx.conf to put these translations, `[[[[lang]]]]` in the `[[[Extras]]]` section.
+If a new chart named, `memoryUsage` is defined that displays 3 series of data, `mem_size`, `mem_rss`, and `mem_shared`; the `lang` section for English would look like the following.
+```
+    [[jas]]
+        [[[Extras]]]
+            [[[[lang]]]]
+                [[[[[en]]]]]
+                    [[[[[[Labels]]]]]]
+                        [[[[[[[Generic]]]]]]]
+                            # The chart displays 3 data series, mem_size, mem_rss, and mem_share
+                            mem_size = Memory Size
+                            mem_rss = Memory RSS
+                            mem_share = Memory Share
+                    [[[[[[Texts]]]]]]
+                            # The title of the memoryUsage chart
+                            memoryUsage_title = Usage
+```
+
+TODO - redo the following
+
+With  the exception of date/time formatting, weewx-jas uses [WeeWX localization support](http://http://weewx.com/docs/customizing.htm).
+weewx-jas does not follow WeeWX convention for these reasons.
+
+1. WeeWX uses javascript to format the dates and times.
+Because weewx-jas receives some data via MQTT it formats the data with [momentjs](http://https://momentjs.com).
+2. weewx-jas allows different date and time formats depending on the context.
+
+For example the date shown as an x-axis label might be different than what is shown in the tooltip.
+This results in date and time formats also being defined in the 'lang.conf' file under the `[Texts]` section.
+If one wishes to change the format but does not want or need to translate the skin, the weewx.conf can be updated to accomplish this.
+It would look something like this.
+
+```
+[StdReport]
+.
+.
+.
+    [[jas]]
+        skin = jas
+.
+.
+.
+        [[[Texts]]]
+            [[[[aggregate_interval_none]]]]
+                tooltip_x              = HH:mm
+                xaxis_label            = HH:mm    
+                label                  = HH:mm 
+```
