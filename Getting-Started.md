@@ -3,7 +3,8 @@
 ## Prerequisites
 
 A basic understanding of WeeWX and MQTT is required.
-when creating new charts, an understanding of Apache ECharts is necessary.
+When creating new charts, an understanding of Apache ECharts is necessary.
+To change the layout, HTML and CSS knowledge is required.
 
 ## Installation
 
