@@ -82,7 +82,11 @@ Any valid [series option and sub-option(s)](https://echarts.apache.org/en/option
 
 The `weewx` section is for options that are used by weewx-jas.
 
-- `data_binding` - Sets the WeeWX data_binding for this observation .
+##### data_binding = 
+
+Sets the WeeWX data_binding for this observation .
+
+
 - `aggregate_type` - Sets the WeeWX aggregate_type for this observation.
 - `unit` -
 
