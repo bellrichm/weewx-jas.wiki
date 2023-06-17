@@ -87,8 +87,11 @@ The `weewx` section is for options that are used by weewx-jas.
 Sets the WeeWX data_binding for this observation .
 
 
-- `aggregate_type` - Sets the WeeWX aggregate_type for this observation.
-- `unit` -
+##### aggregate_type = 
+
+Sets the WeeWX aggregate_type for this observation.
+
+##### unit =
 
 Putting it all together, the WeeWX configuration would look like this.
 
