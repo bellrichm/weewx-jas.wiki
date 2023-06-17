@@ -68,12 +68,6 @@ weewx-jas will create the `name` and `data` options for each series.
 
 #### `[[[[[[[observation-name]]]]]]]`
 
-##### aggregate_type  =
-
-##### data_binding =
-
-##### observation =
-
 ##### _EChart Options_
 
 Any valid [series option and sub-option(s)](https://echarts.apache.org/en/option.html#series).
@@ -92,6 +86,8 @@ Sets the WeeWX data_binding for this observation .
 Sets the WeeWX aggregate_type for this observation.
 
 ##### unit =
+
+Sets the WeeWX unit for this observation.
 
 Putting it all together, the WeeWX configuration would look like this.
 
