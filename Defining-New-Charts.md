@@ -44,16 +44,19 @@ Any valid [EChart option and sub-option(s)](https://echarts.apache.org/en/option
 
 The `weewx` section is for options that are used by weewx-jas.
 
-data_binding = Sets the WeeWX data_binding for this chart.
+##### data_binding = 
 
-title = Sets the title for this chart. 
+Sets the WeeWX data_binding for this chart.
+
+##### title = 
+Sets the title for this chart. 
 If not set, the variable `’chart-name’_title` in the `lang` files can be used to set the title.
 
 ##### `[[[[[[[yAxis]]]]]]]`
 
 ###### `[[[[[[[[index-number]]]]]]]]`
 
-####### _EChart Options_
+###### _EChart Options_
 
 Any valid [yAxis option and sub-option(s)](https://echarts.apache.org/en/option.html#yAxis).
 
@@ -65,11 +68,11 @@ weewx-jas will create the `name` and `data` options for each series.
 
 #### `[[[[[[[observation-name]]]]]]]`
 
-aggregate_type  =
+##### aggregate_type  =
 
-data_binding =
+##### data_binding =
 
-observation =
+##### observation =
 
 ##### _EChart Options_
 
