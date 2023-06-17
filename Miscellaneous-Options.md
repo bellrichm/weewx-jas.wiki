@@ -15,6 +15,8 @@ The version of the bootstrap icons to use. Normally this should not be changed.
 
 ## css_override =
 
+The name of a cheetah include file that contains user specified CSS.
+
 ## data_binding =
 
 The default WeeWX database binding for weewx-jas to use.
@@ -61,3 +63,6 @@ For more information see, https://www.w3.org/International/questions/qa-lang-pri
 **Experimental**
 
 ## themes = 
+
+Valid values are, `light` or `dark`. This designates the default theme.
+
