@@ -19,8 +19,6 @@ X.Y.Z is the release.
 
 Prior to making any updates/changes, always make a backup.
 
-Prior to making any updates/changes, always make a backup.
-
 ## Preqrequisites
 
 |WeeWX version   |Python version                               |

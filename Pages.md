@@ -30,13 +30,13 @@ year and every year/month in the database. Theses pages must have [navbar = prim
 
 The name of a cheetah include file that will be used to generate the ‘about’ page. Note, this is only valid in the about page section.
 
-**Note: Due to the way Cheetah compiles templates, do *not* dynamically geneate this file.**
+**Note: Due to the way Cheetah compiles templates, do *not* dynamically generate this file.**
 
 ## layout =
 
 The name of a cheetah include file that will change the layout of all pages except the ‘about’ page.
 
-**Note: Due to the way Cheetah compiles templates, do *not* dynamically geneate this file.**
+**Note: Due to the way Cheetah compiles templates, do *not* dynamically generate this file.**
 
 ## The `[[[[[page-name]]]]]` stanza
 
