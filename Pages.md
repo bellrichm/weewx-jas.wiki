@@ -24,23 +24,25 @@ WeeWX-jas has the following pages.
 - Time period: The period of time from which the data is displayed.
 - Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
 - The year-archive and month-archive are more like a template that will generate a page for every
-year and every year/month in the database. Theses pages must have `navbar = primary`.
+year and every year/month in the database. Theses pages must have [navbar = primary](https://github.com/bellrichm/weewx-jas/wiki/Pages#navbar-).
 
 ## filename =
 
 The name of a cheetah include file that will be used to generate the ‘about’ page. Note, this is only valid in the about page section.
 
+**Note: Due to the way Cheetah compiles templates, do *not* dynamically geneate this file.**
+
 ## layout =
 
 The name of a cheetah include file that will change the layout of all pages except the ‘about’ page.
 
-The pages to include is configured by including a  [[[[[*page*]]]]] subsection for the desired named page.
-The order of the [[[[[*page*]]]]] sections is the order the pages will be displayed in the menu.
+**Note: Due to the way Cheetah compiles templates, do *not* dynamically geneate this file.**
 
 ## The `[[[[[page-name]]]]]` stanza
 
-Each page to be displayed has its own section that is the name of the page.
-It is one of the values listed in the above table.
+The pages to display are configured by including a [[[[[*page-name*]]]]] subsection for the desired named page.
+The order of the [[[[[*page-name*]]]]] sections is the order the pages will be displayed in the navigation menu.
+It is one of the values listed in the [above table](https://github.com/bellrichm/weewx-jas/wiki/Pages#the-pages-section).
 
 ### delay_seconds =
 
