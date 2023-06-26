@@ -11,11 +11,13 @@ The version of the bootstrap library to use. Normally this should not be changed
 
 ## bootstrap_icons_version =
 
-The version of the bootstrap icons to use. Normally this should not be changed.
+The version of the bootstrap icons library to use. Normally this should not be changed.
 
 ## css_override =
 
 The name of a cheetah include file that contains user specified CSS.
+
+**Note: Due to the way Cheetah compiles templates, do *not* dynamically generate this file.**
 
 ## data_binding =
 
@@ -45,7 +47,7 @@ If not set or set to an invalid page, the ‘first’ page in the navbar is used
 
 ## momentjs_version =
 
-The version of the mqtt library to use. Normally this should not be changed.
+The version of the momentjs library to use. Normally this should not be changed.
 
 ## paho_mqtt_version =
 
