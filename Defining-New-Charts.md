@@ -55,9 +55,13 @@ If not set, the variable `’chart-name’_title` in the `lang` files can be use
 
 ##### `[[[[[[[yAxis]]]]]]]`
 
+Used to specify optons specific the y-axis.
+
 ###### `[[[[[[[[index-number]]]]]]]]`
 
-###### _EChart Options_
+The ECharts index number of the y-axis the options are being specified for.
+
+###### _EChart Options_ =
 
 Any valid [yAxis option and sub-option(s)](https://echarts.apache.org/en/option.html#yAxis).
 
@@ -69,7 +73,7 @@ weewx-jas will create the `name` and `data` options for each series.
 
 #### `[[[[[[[observation-name]]]]]]]`
 
-##### _EChart Options_
+##### _EChart Options_ =
 
 Any valid [series option and sub-option(s)](https://echarts.apache.org/en/option.html#series).
 
