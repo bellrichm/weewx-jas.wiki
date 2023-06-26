@@ -29,7 +29,7 @@ The version of the vanilla-datetimerange-picker library to use. Normally this sh
 
 ## echarts_version =
 
-The version of the echarts library to use. Normally this should not be changed>
+The version of the ECharts library to use. Normally this should not be changed>
 
 ## jas_debug_level =
 

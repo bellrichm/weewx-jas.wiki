@@ -5,8 +5,8 @@ A very complete set of [reference documentation](https://echarts.apache.org/hand
 WeeWX-jas also contains some [basic charts](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 With the exception of `series` and `weewx`, options map directly to [EChart configuration options](https://echarts.apache.org/en/option.html).
-Specifically, objects ({}) in the echart configuration map to sections ([]) in the weewx.conf.
-So if you wanted to configure the title for the chart, the echart configuration  would look like this.
+Specifically, objects ({}) in the EChart configuration map to sections ([]) in the weewx.conf.
+So if you wanted to configure the title for the chart, the EChart configuration  would look like this.
 
 ```
 var option = {
