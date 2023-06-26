@@ -14,14 +14,14 @@ The default is not set.
 
 ### observation =
 
-An observation can be displayed more promimently by setting `observation =` to the desired observation.
+An observation can be displayed more promimently in the current section's 'header' by setting `observation =` to the desired observation.
 
 ### The `[[[[[observations]]]]]` section
 
 #### The `[[[[[[observation-name]]]]]]` section
 
 Each section is the name of a WeeWX observation to be displayed.
-The observations are displayed in the order that they are in.
+The order of the `observation-name` sections controls the order are the observations are displayed.
 
 #### max_decimals =
 
@@ -81,7 +81,7 @@ There is no configuration, but the `client_id =` and `client_secret =` must be s
 ## The `[[[[minmax]]]]` section
 
 This section is used to display the min/max value of WeeWX observations.
-Each observation to be displayed is a section within the `[[[[minmax]]]]` setting.
+Each observation to be displayed is a section within the `[[[[minmax]]]][[[[[observations]]]]]` setting.
 
 ### data_binding =
 
@@ -92,7 +92,7 @@ The WeeWX data_binding for the `minmax` section.
 #### The `[[[[[[observation-name]]]]]]` section
 
 Each section is the name of a WeeWX observation to be displayed.
-The observations are displayed in the order that they are in.
+The order of the `observation-name` sections controls the order are the observations are displayed.
 
 ##### data_binding =
 
@@ -134,6 +134,11 @@ It just needs to be included on a [page](https://github.com/bellrichm/weewx-jas/
 
 ## The `[[[[thisdate]]]]` section
 
+This section is used to display the value of the observation on the current date but in the time period of the page.
+For example, if the current date is January 1, 2020 and the page being displayed is the data for the year 1999;
+the `thisdate` section will show data for January 1, 1999.
+Each observation to be displayed is a section within the `[[[[this]]]][[[[[observations]]]]]` setting.
+
 ### data_binding =
 
 The WeeWX data_binding for `thisdate` section.
@@ -143,7 +148,7 @@ The WeeWX data_binding for `thisdate` section.
 #### The `[[[[[[observation-name]]]]]]` section
 
 Each section is the name of a WeeWX observation to be displayed.
-The observations are displayed in the order that they are in.
+The order of the `observation-name` sections controls the order are the observations are displayed.
 
 ##### data_binding =
 
