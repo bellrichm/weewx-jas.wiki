@@ -5,6 +5,11 @@ Sections display information other than charts and can be included on any [page]
 
 ## The `[[[[current]]]]` section
 
+### grid_cols
+
+Override the default and page `hris_cols` setting.
+For more information see, [grid_cols](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous-Options#grid_cols-) at the page level.
+
 This section is used to display the current value of WeeWX observations.
 
 ### header_max_decimals =
