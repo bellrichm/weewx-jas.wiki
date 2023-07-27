@@ -29,7 +29,24 @@ The version of the vanilla-datetimerange-picker library to use. Normally this sh
 
 ## echarts_version =
 
-The version of the ECharts library to use. Normally this should not be changed>
+The version of the ECharts library to use. Normally this should not be changed.
+
+## grid_cols =
+
+The jas skin uses [Bootstrap](https://getbootstrap.com) to control the layout.
+A key feature of Bootstrap is its [grid system](https://getbootstrap.com/docs/5.0/layout/grid/
+).
+It is a twelve column system and [tiered breakpoints](https://getbootstrap.com/docs/5.0/layout/breakpoints/
+).
+jas allows control over this via the `grid_cols` configuration option.
+This option is used to specify the classes for a given column of data.
+The  default value is `col-12 col-xl-6 mb-4`.
+The `col-12` says that the data too be rendered will take all twelve of Bootstrap's columns.
+Said a different way, the data will be in on column.  
+The `col-xl-6` says that for [breakpoints](https://getbootstrap.com/docs/5.0/layout/breakpoints/) the data will take six of Bootstrap's twelve columns.
+Said a different way, the data will be rendered in two columns.
+The `mb-4` is specifying the [bottom margin](https://getbootstrap.com/docs/5.0/utilities/spacing/).
+This is one way to add space between the displayed data.
 
 ## jas_debug_level =
 
