@@ -49,12 +49,22 @@ Authentication username for this connection.
 
 If true, use an SSL Websocket connection.
 
-## `[[[[[fields]]]]]`
+## `[[[[[topics]]]]]`
 
-### `[[[[[[field-name]]]]]]`
+Each subsection is a topic to subscribe to.
+
+### `[[[[[[topic-name]]]]]]`
+
+Each topic to subscribe to has its own section that is the name of the topic to subscribe to.
+
+#### `[[[[[[[fields]]]]]]]`
+
+Each subsection us a field that needs to be configured.
+
+##### `[[[[[[[[field-name]]]]]]]]`
 
 The name of the observation in the MQTT payload.
 
-#### name =
+###### name =
 
 The WeeWX name.
