@@ -27,6 +27,10 @@ The default WeeWX database binding for weewx-jas to use.
 
 The version of the vanilla-datetimerange-picker library to use. Normally this should not be changed.
 
+## chart_modal =
+
+When `True`, clicking on the chart title will display rhe chart in a modal window.
+
 ## echarts_version =
 
 The version of the ECharts library to use. Normally this should not be changed.
@@ -77,7 +81,7 @@ The version of the popper library to use. Normally this should not be changed>
 ## use_browser_language_preference =
 
 When `true`, weewx-jas uses the browser’s language preferences to determine the language to use.
-For more information see, https://www.w3.org/International/questions/qa-lang-priorities#changing
+For more information see, [https://www.w3.org/International/questions/qa-lang-priorities#changing](https://www.w3.org/International/questions/qa-lang-priorities#changing)
 **Experimental**
 
 ## themes =

@@ -28,12 +28,17 @@ An observation can be displayed more promimently in the current section's 'heade
 Each section is the name of a WeeWX observation to be displayed.
 The order of the `observation-name` sections controls the order are the observations are displayed.
 
-#### max_decimals =
+##### display =
+
+Controls if this observation is displayed in the page and/or modal.
+Default value is `page, modal` which results in the observation being displayed on the pagevand modal window'
+
+##### max_decimals =
 
 The maximum number of decimals to display for this observation.
 The default is not set.
 
-#### mqtt =
+##### mqtt =
 
 When set to false the observation will not be updated from the MQTT message.
 This is useful for observations that are 'summed', like rain and ET.

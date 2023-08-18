@@ -44,6 +44,10 @@ The pages to display are configured by including a [[[[[*page-name*]]]]] subsect
 The order of the [[[[[*page-name*]]]]] sections is the order the pages will be displayed in the navigation menu.
 It is one of the values listed in the [above table](https://github.com/bellrichm/weewx-jas/wiki/Pages#the-pages-section).
 
+### chart_modal =
+
+Overrides the [chart_modal](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous#chart_modal) at the page level.
+
 ### delay_seconds =
 
 The time to wait after the interval has reached before reloading the page.

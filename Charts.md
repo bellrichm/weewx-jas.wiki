@@ -21,3 +21,9 @@ Each section under `[[[chart_definitions]]` is a separate chart.
 In addition to the predefined charts, it is ‘easy’ to [define additional charts](https://github.com/bellrichm/weewx-jas/wiki/Defining-New-Charts)
 
 To display a chart it needs to be added to a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages#the-pages-section).
+
+Some chart options can be configured in the `[[[[pages]]][[[[[page-name]]][[[[[[chart-name]]]]]] section.
+
+## chart_modal =
+
+Overrides the [chart_modal](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous#chart_modal) for this specific `chart`.
