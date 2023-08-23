@@ -51,16 +51,22 @@ Prior to making any updates/changes, always make a backup.
 4. Configure
 
          ```
-        [StdReport]
-            [[jas]]
-                [[[Extras]]]
-                    [[[[chart_definitions]]]]
-                        [[[[[outTempChart]]]]]
-                            [[[[[[series]]]]]]
-                                [[[[[[[outTemp]]]]]]]
+    [StdReport]
+        [[jas]]
+            skin = jas
+            lang = en
+            HTML_ROOT = jas
+            [[[Extras]]]
+                [[[[chart_definitions]]]]
+                    [[[[[outTempChart]]]]]
+                        [[[[[[series]]]]]]
+                            [[[[[[[outTemp]]]]]]]
+                [[[[pages]]]]
+                    [[[[[day]]]]]
+                        [[[[[[outTemp]]]]]]
         ```
 
-    This will configure weewx-jas to create a line chart of the outTemp observation.
+    This will configure weewx-jas to create a line chart of the outTemp observation and display it on the day page.
     For additional information read [Customizing](https://github.com/bellrichm/weewx-jas/wiki/Customizing).
 
 5. Restart WeeWX
