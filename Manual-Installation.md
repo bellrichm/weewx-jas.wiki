@@ -50,7 +50,7 @@ Prior to making any updates/changes, always make a backup.
 
 4. Configure
 
-         ```
+     ```
     [StdReport]
         [[jas]]
             skin = jas
@@ -64,10 +64,10 @@ Prior to making any updates/changes, always make a backup.
                 [[[[pages]]]]
                     [[[[[day]]]]]
                         [[[[[[outTemp]]]]]]
-        ```
+    ```
 
     This will configure weewx-jas to create a line chart of the outTemp observation and display it on the day page.
-    For additional information read [Customizing](https://github.com/bellrichm/weewx-jas/wiki/Customizing).
+    For additional information read [Customizing](https://github.com/bellrichm/weewx-jas/wiki/  ).
 
 5. Restart WeeWX
 

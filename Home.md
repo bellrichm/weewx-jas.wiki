@@ -9,6 +9,10 @@ The following javascript libraries are used in addition to Apache ECharts.
 - [popper](https://popper.js.org/)
 - [vanilla-datetimerange-picker](https://github.com/alumuko/vanilla-datetimerange-picker)
 
+## Getting Started
+
+Not sure where to start? Read the [getting start notes](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started).
+
 ## Description
 
 Highly configurable.
