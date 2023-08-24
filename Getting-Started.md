@@ -1,5 +1,89 @@
 # Getting Started
 
+## Overview
+
+Like many skins, when displaying data, WeeWX-jas does not interact directly with the database.
+It uses WeeWX utilities to extract the data.
+These utilities run at the end of the WeeWX archive period.
+Some skins, like Standard and Seasons, create images and html that can be directly displayed.
+Others, like WeeWX-jas, extract the data and use Javascript libraries to create charts.
+
+### WeeWX-jas Components
+
+WeeWX-jas is made up of ‘pages’.
+Each page is made up of four components, data, HTML, charts, and Javascript.
+
+#### Data
+
+This is what will be displayed in either charts or as an HTML element, like a table.
+When displaying observations for time periods such as current conditions, this year, today, etc.;
+this will change every archive period as more recent observations are gathered.
+Assuming no changes to WeeWX-jas nor any configuration changes, for historical time periods, such as a past month or past year, this data will not change.
+
+#### HTML
+
+This is the layout of a given a page in WeeWX-jas.
+Assuming no changes to WeeWX-jas nor any configuration changes, these will never change.
+
+#### Charts
+
+This is the Javascript that creates the charts from the data.
+Assuming no changes to WeeWX-jas nor any configuration changes, these will never change.
+
+#### Charts
+
+This ‘glues’ the user interface together.
+It does such things as formatting date/times, formatting numerical data, displaying text in the correct language, etc.
+Assuming no changes to WeeWX-jas nor any configuration changes, these will never change.
+
+### Generating WeeWX-jas pages
+
+#### Data
+
+##### Historical Time Period
+
+When WeeWX kicks of the report generation, it checks to see if the data has been generated.
+It only generates the data if it is ‘missing’.
+
+##### Current Time Period
+
+To do- fill in
+
+#### HTML
+
+##### Historical Time Period
+
+When WeeWX kicks of the report generation, it checks to see if the HTML has been generated.
+It only generates the HTML if it is ‘missing’.
+
+##### Current Time Period
+
+#### Charts
+
+The charts are generated once, at the end of the first archive period.
+
+##### Historical Time Period
+
+When WeeWX kicks of the report generation, it checks to see if the chart has been generated.
+It only generates the charts if it is ‘missing’.
+
+##### Current Time Period
+
+#### Javascript
+
+##### Historical Time Period
+
+When WeeWX kicks of the report generation, it checks to see if the Javascript  has been generated.
+It only generates the Javascript if it is ‘missing’.
+
+##### Current Time Period
+
+The Javascript is generated once, at the end of the first archive period.
+
+### Conclusion
+
+To do - fill in
+
 ## Prerequisites
 
 A basic understanding of WeeWX and MQTT is required.
