@@ -47,7 +47,7 @@ It only generates the data if it is ‘missing’.
 
 ##### Current Time Period
 
-To do- fill in
+To do- fill in note, yesterday is a special case and are generated once a day
 
 #### HTML
 
@@ -60,14 +60,14 @@ It only generates the HTML if it is ‘missing’.
 
 #### Charts
 
-The charts are generated once, at the end of the first archive period.
-
 ##### Historical Time Period
 
 When WeeWX kicks of the report generation, it checks to see if the chart has been generated.
 It only generates the charts if it is ‘missing’.
 
 ##### Current Time Period
+
+The charts are generated once, at the end of the first archive period.
 
 #### Javascript
 
