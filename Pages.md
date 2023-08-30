@@ -36,6 +36,18 @@ The name of a cheetah include file that will be used to generate the ‘about’
 
 The name of a cheetah include file that will change the layout of all pages except the ‘about’ page.
 
+## query_string_on
+
+Provides the ability to add a query string to requests for a `page` or requests for the page’s `data`.
+This allows the serving infrastructure to use the query string as part of the cache key.
+The `data` query string is the timestamp that the data was generated.
+This makes it easy to ‘break’ the cache when new data has been generated.
+The `page` query string is the current timestamp.
+This ensures the `page` is never cached an it will be updated with the new `data` query string.
+Valid values are any combination of `page` and `data.
+For example, `query_string_on = page, data` or `query_string_on = page` or `query_string_on = data`, etc.
+The default value is `not set`.
+
 **Note: Due to the way Cheetah compiles templates, do *not* dynamically generate this file.**
 
 ## The `[[[[[page-name]]]]]` stanza
