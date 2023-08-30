@@ -44,7 +44,7 @@ The `data` query string is the timestamp that the data was generated.
 This makes it easy to ‘break’ the cache when new data has been generated.
 The `page` query string is the current timestamp.
 This ensures the `page` is never cached an it will be updated with the new `data` query string.
-Valid values are any combination of `page` and `data.
+Valid values are any combination of `page` and `data`.
 For example, `query_string_on = page, data` or `query_string_on = page` or `query_string_on = data`, etc.
 The default value is `not set`.
 
@@ -74,7 +74,7 @@ When set to `false`, the page will not be displayed
 
 For charts that display multiple years of data, controls the ending year to display.
 
-## grid_cols =
+### grid_cols =
 
 Override the default [grid_cols](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous-Options#grid_cols-) at the page level.
 
