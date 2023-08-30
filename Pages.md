@@ -89,7 +89,7 @@ When set to `secondary`, the page is placed in a `more` dropdown in the navbar.
 Controls if page sections are updated with MQTT data.
 
 
-## query_string_on
+### query_string_on
 
 Provides the ability to add a query string to requests for a `page` or requests for the page’s `data`.
 Valid values are any combination of `page` and `data`.
