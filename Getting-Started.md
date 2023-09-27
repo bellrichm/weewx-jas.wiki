@@ -16,9 +16,19 @@ Each page is made up of four components, data, HTML, charts, and Javascript.
 #### Data
 
 This is what will be displayed in either charts or as an HTML element, like a table.
+The data component is made up of the following two sub-components.
+
+##### Data Loader
+
+This is the code that loads the WeeWX json formatted data into WeeWX-Jas.
 When displaying observations for time periods such as current conditions, this year, today, etc.;
-this will change every archive period as more recent observations are gathered.
-Assuming no changes to WeeWX-jas nor any configuration changes, for historical time periods, such as a past month or past year, this data will not change.
+the data that is loaded will change every archive period as more recent observations are gathered.
+Assuming no changes to WeeWX-Jas nor any configuration changes, for historical time periods, such as a past month or past year, the data will not change.
+
+##### Data Helper
+
+This is the code manipulates the json formatted data into the format that WeeWX-Jas uses.
+For example, it takes the json formatted data of observations for a given time period and finds the minimum value.
 
 #### HTML
 
@@ -38,7 +48,7 @@ Assuming no changes to WeeWX-jas nor any configuration changes, these will never
 
 ### Generating WeeWX-jas pages
 
-#### Data
+#### Data Loader
 
 ##### Historical Time Period
 
@@ -49,6 +59,17 @@ It only generates the data if it is ‘missing’.
 
 To do- fill in note, yesterday is a special case and are generated once a day
 
+#### Data Helper
+
+##### Historical Time Period
+
+When WeeWX kicks of the report generation, it checks to see if the Javascript  has been generated.
+It only generates the Javascript if it is ‘missing’.
+
+##### Current Time Period
+
+The Javascript is generated once, at the end of the first archive period.
+
 #### HTML
 
 ##### Historical Time Period
@@ -57,6 +78,8 @@ When WeeWX kicks of the report generation, it checks to see if the HTML has been
 It only generates the HTML if it is ‘missing’.
 
 ##### Current Time Period
+
+The HTML is generated once, at the end of the first archive period.
 
 #### Charts
 
