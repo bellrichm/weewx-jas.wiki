@@ -22,8 +22,13 @@ In addition to the predefined charts, it is ‘easy’ to [define additional cha
 
 To display a chart it needs to be added to a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages#the-pages-section).
 
-Some chart options can be configured in the `[[[[pages]]][[[[[page-name]]][[[[[[chart-name]]]]]] section.
+The following chart options ate configured in the `[[[[pages]]][[[[[page-name]]][[[[[[chart-name]]]]]] section.
 
 ## chart_modal =
 
-Overrides the [chart_modal](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous#chart_modal) for this specific `chart`.
+Overrides the [chart_modal](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous-Options#chart_modal-) for this specific `chart`.
+
+## series_type = 
+When set to `mqtt` the chart will be updated when a new MQTT message is received.
+The setting `mqtt` is mutually exclusive with setting `chart_modal = True`.
+**Experimental - maybe removed in the future.**
