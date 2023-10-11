@@ -1,52 +1,69 @@
 # Getting Started
 
+## Prerequisites
+
+A basic understanding of [WeeWX](https://weewx.com) is required.
+When creating new charts, an understanding of [Apache ECharts](https://echarts.apache.org/en/index.html) is necessary.
+To change the layout, [Bootstrap](https://getbootstrap.com/) knowledge is required.
+If MQTT is being used, some knowledge of [MQTT](https://www.eclipse.org/paho/index.php?page=clients/js/index.php) is required.
+
+## Installation
+
+Follow the [instructions](https://github.com/bellrichm/weewx-jas#installation) to install WeeWX-JAS.
+
+## Customizing
+
+See [Customizing](https://github.com/bellrichm/weewx-jas/wiki/Customizing)
+
 ## Overview
 
-Like many skins, when displaying data, WeeWX-jas does not interact directly with the database.
+Like many skins, when displaying data, WeeWX-JAS does not interact directly with the database.
 It uses WeeWX utilities to extract the data.
 These utilities run at the end of the WeeWX archive period.
 Some skins, like Standard and Seasons, create images and html that can be directly displayed.
-Others, like WeeWX-jas, extract the data and use Javascript libraries to create charts.
+Others, like WeeWX-JAS, extract the data and use Javascript libraries to create charts.
 
-### WeeWX-jas Components
+### WeeWX-JAS Components
 
-WeeWX-jas is made up of ‘pages’.
-Each page is made up of four components, data, HTML, charts, and Javascript.
+WeeWX-JAS is made up of [pages](https://github.com/bellrichm/weewx-jas/wiki/Pages).
+Each page is made up of four components, data, HTML, chartd, and Javascript code.
 
 #### Data
 
-This is what will be displayed in either charts or as an HTML element, like a table.
+This is what will be displayed in either [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts)
+or as [section](https://github.com/bellrichm/weewx-jas/wiki/Sections), like a table.
 The data component is made up of the following two sub-components.
 
 ##### Data Loader
 
-This is the code that loads the WeeWX json formatted data into WeeWX-Jas.
+This is the code that loads the WeeWX json formatted data into WeeWX-JAS.
 When displaying observations for time periods such as current conditions, this year, today, etc.;
 the data that is loaded will change every archive period as more recent observations are gathered.
-Assuming no changes to WeeWX-Jas nor any configuration changes, for historical time periods, such as a past month or past year, the data will not change.
+Assuming no changes to WeeWX-JAS nor any configuration changes, for historical time periods, such as a past month or past year, the data will not change.
 
 ##### Data Helper
 
-This is the code manipulates the json formatted data into the format that WeeWX-Jas uses.
+This is the code manipulates the json formatted data into the format that WeeWX-JAS uses.
 For example, it takes the json formatted data of observations for a given time period and finds the minimum value.
+Assuming no changes to WeeWX-JAS nor any configuration changes, these will never change.
 
 #### HTML
 
-This is the layout of a given a page in WeeWX-jas.
-Assuming no changes to WeeWX-jas nor any configuration changes, these will never change.
+This is the layout of a given a page in WeeWX-JAS.
+Assuming no changes to WeeWX-JAS nor any configuration changes, these will never change.
 
 #### Charts
 
 This is the Javascript that creates the charts from the data.
-Assuming no changes to WeeWX-jas nor any configuration changes, these will never change.
+Assuming no changes to WeeWX-JAS nor any configuration changes, these will never change.
 
-#### Charts
+#### Javascript Code
 
 This ‘glues’ the user interface together.
 It does such things as formatting date/times, formatting numerical data, displaying text in the correct language, etc.
-Assuming no changes to WeeWX-jas nor any configuration changes, these will never change.
+Assuming no changes to WeeWX-JAS nor any configuration changes, these will never change.
 
-### Generating WeeWX-jas pages
+### Generating WeeWX-JAS Components
 
 #### Data Loader
 
@@ -55,9 +72,33 @@ Assuming no changes to WeeWX-jas nor any configuration changes, these will never
 When WeeWX kicks of the report generation, it checks to see if the data has been generated.
 It only generates the data if it is ‘missing’.
 
+The historical data aggregates data by day. For example, the minimum temperature is the minimum for a day.
+Historical data is also displayed for the current year and month.
+Because 'current' historical data changes on the day boundary, this data is only generated once per day.
+
+current year and month special case
+
 ##### Current Time Period
 
-To do- fill in note, yesterday is a special case and are generated once a day
+###### day and last24hours
+
+'day' and 'last24hours' time periods have no aggregation and therefore are generated every aggregation period.
+
+###### week and last7days
+
+'week' and 'last7days' time periods are aggregated on the hour and therefore are generated once per hour.
+
+###### month and last31days
+
+'month' and 'last31days' time periods are aggregated on the day and therefore are generated once per day.
+
+###### year and last366days
+
+'year' and 'last366days' time periods are aggregated on the day and therefore are generated once per day.
+
+###### yesterday
+
+'yesterday' has no aggregation but only changes once per day and therefore are generated once per day.
 
 #### Data Helper
 
@@ -102,24 +143,6 @@ It only generates the Javascript if it is ‘missing’.
 ##### Current Time Period
 
 The Javascript is generated once, at the end of the first archive period.
-
-### Conclusion
-
-To do - fill in
-
-## Prerequisites
-
-A basic understanding of WeeWX and MQTT is required.
-When creating new charts, an understanding of Apache ECharts is necessary.
-To change the layout, HTML and CSS knowledge is required.
-
-## Installation
-
-Follow the [instructions](https://github.com/bellrichm/weewx-jas#installation) to install weewx-jas.
-
-## Customizing
-
-See [Customizing](https://github.com/bellrichm/weewx-jas/wiki/Customizing)
 
 ## Ask for Help
 
