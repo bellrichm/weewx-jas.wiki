@@ -2,7 +2,7 @@
 
 Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
-WeeWX-jas has the following pages.
+WeeWX-JAS has the following pages.
 
 | Name          | Time period                  | Data ('no' aggregation) | Sum (chart) | Sum (current)     | Min/Max        |
 |---------------|------------------------------|-------------------------|-------------|-------------------|----------------|

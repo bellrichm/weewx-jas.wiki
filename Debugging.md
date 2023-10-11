@@ -29,4 +29,4 @@ or [post on WeeWX google group](https://groups.google.com/g/weewx-user).
 
 ## Going it alone
 
-Todo - document jas logging facility
+Todo - document WeeWX-JAS logging facility

@@ -1,6 +1,6 @@
 # Customizing
 
-A primary goal of WeeWX-jas is for it to be highly customizable. It has the following structure.
+A primary goal of WeeWX-JAS is for it to be highly customizable. It has the following structure.
 
 ## Pages
 
