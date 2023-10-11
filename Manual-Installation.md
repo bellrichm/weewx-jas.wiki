@@ -9,7 +9,7 @@ See [where to find things](http://weewx.com/docs/usersguide.htm#Where_to_find_th
 in the WeeWX [User's Guide](http://weewx.com/docs/usersguide.htm") for the definitive information.
 The following symbolic names are used to define the various locations:
 
-* *$DOWNLOAD_ROOT* - The directory containing the downloaded *weewx-jas* extension.
+* *$DOWNLOAD_ROOT* - The directory containing the downloaded *WeeWX-JAS* extension.
 * *$BIN_ROOT* - The directory where WeeWX executables are located.
 * *$SKIN_ROOT* - The directory wehere WeeWX skins are located.
 * *$CONFIG_ROOT* - The directory where the configuration (typically, weewx.conf) is located.
@@ -27,7 +27,7 @@ Prior to making any updates/changes, always make a backup.
 
 ## Instructions
 
-1. Download weewx-jas
+1. Download WeeWX-JAS
 
     ```
     wget -P $DOWNLOAD_ROOT https://github.com/bellrichm/weewx-jas/archive/vX.Y.Z.tar.gz
@@ -35,7 +35,7 @@ Prior to making any updates/changes, always make a backup.
 
     All of the releases can be found [here](https://github.com/bellrichm/weewx-jas/releases) and this is the [latest](https://github.com/bellrichm/weewx-jas/releases/latest).
 
-2. Unpack weewx-jas
+2. Unpack WeeWX-JAS
 
     ```
     tar xvfz vX.Y.Z.tar.gz
@@ -66,7 +66,7 @@ Prior to making any updates/changes, always make a backup.
                         [[[[[[outTemp]]]]]]
     ```
 
-    This will configure weewx-jas to create a line chart of the outTemp observation and display it on the day page.
+    This will configure WeeWX-JAS to create a line chart of the outTemp observation and display it on the day page.
     For additional information read [Customizing](https://github.com/bellrichm/weewx-jas/wiki/  ).
 
 5. Restart WeeWX

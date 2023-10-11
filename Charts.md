@@ -1,7 +1,7 @@
 # Charts
 
 [Apache ECharts](https://echarts.apache.org/en/index.html) is the charting engine.
- weewx-jas comes with many predefined charts.
+ WeeWX-JAS comes with many predefined charts.
 A few examples are below.
 
 This chart shows multiple data series in a single chart.
@@ -10,7 +10,7 @@ This chart shows multiple data series in a single chart.
 Here is a chart with multiple y-axis charting data with lines and a scatter plot.
 ![Outside Humidity](https://github.com/bellrichm/weewx-jas/wiki/images/outHumidity.png)
 
-weewx-jas also has the ability to chart historical data.
+WeeWX-JAS also has the ability to chart historical data.
 This charts visualizes data across years.
 ![Year to Year](https://github.com/bellrichm/weewx-jas/wiki/images/yearToYear.png)
 

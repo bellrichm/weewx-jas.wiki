@@ -42,7 +42,7 @@ Any valid [EChart option and sub-option(s)](https://echarts.apache.org/en/option
 
 #### `[[[[[[weewx]]]]]]`
 
-The `weewx` section is for options that are used by weewx-jas.
+The `weewx` section is for options that are used by WeeWX-JAS.
 
 ##### data_binding =
 
@@ -69,7 +69,7 @@ Any valid [yAxis option and sub-option(s)](https://echarts.apache.org/en/option.
 
 The `[[[[[[series]]]]]]` option can have `N` subsections.
 Each subsection is a WeeWX observation to be plotted.
-weewx-jas will create the `name` and `data` options for each series.
+WeeWX-JAS will create the `name` and `data` options for each series.
 
 #### `[[[[[[[observation-name]]]]]]]`
 
@@ -79,7 +79,7 @@ Any valid [series option and sub-option(s)](https://echarts.apache.org/en/option
 
 ##### `[[[[[[[[weewx]]]]]]]]`
 
-The `weewx` section is for options that are used by weewx-jas.
+The `weewx` section is for options that are used by WeeWX-JAS.
 
 ##### data_binding =
 
@@ -114,7 +114,7 @@ Putting it all together, the WeeWX configuration would look like this.
                                 fontSize = 20
 ```
 
-Or using weewx-jas defaults, a simple line chart of `inTemp` and `outTemp` would like lthis.
+Or using WeeWX-JAS defaults, a simple line chart of `inTemp` and `outTemp` would like lthis.
 
 ```
 [StdReport]

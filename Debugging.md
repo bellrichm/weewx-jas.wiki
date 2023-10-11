@@ -1,6 +1,6 @@
 # Debugging
 
-There are two places that weewx-jas may encounter problems, generating the web content and running the web content.
+There are two places that WeeWX-JAS may encounter problems, generating the web content and running the web content.
 
 ## Debugging content generation
 
@@ -9,7 +9,7 @@ See [Help! Posting to weewx user](https://github.com/weewx/weewx/wiki/Help!-Post
 
 ## Debugging display issues
 
-The easiest way is to provide the url to weewx-jas. The next easiest way is to provide the web content. This is easily done by following these steps
+The easiest way is to provide the url to WeeWX-JAS. The next easiest way is to provide the web content. This is easily done by following these steps
 
 1. Navigate to the 'page' that has the problem.
 2. Right click on the page and select, "Save as"

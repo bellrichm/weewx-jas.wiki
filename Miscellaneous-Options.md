@@ -21,7 +21,7 @@ The name of a cheetah include file that contains user specified CSS.
 
 ## data_binding =
 
-The default WeeWX database binding for weewx-jas to use.
+The default WeeWX database binding for WeeWX-JAS to use.
 
 ## date_picker_version =
 
@@ -63,7 +63,7 @@ Controls logging to the browser’s console.
 
 ## landing_page =
 
-The name of the ‘page’ to display when weewx-jas is first displayed.
+The name of the ‘page’ to display when WeeWX-JAS is first displayed.
 If not set or set to an invalid page, the ‘first’ page in the navbar is used.
 
 ## momentjs_version =
@@ -80,7 +80,7 @@ The version of the popper library to use. Normally this should not be changed>
 
 ## use_browser_language_preference =
 
-When `true`, weewx-jas uses the browser’s language preferences to determine the language to use.
+When `true`, WeeWX-JAS uses the browser’s language preferences to determine the language to use.
 For more information see, [https://www.w3.org/International/questions/qa-lang-priorities#changing](https://www.w3.org/International/questions/qa-lang-priorities#changing)
 **Experimental**
 

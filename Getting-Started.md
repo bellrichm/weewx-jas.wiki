@@ -149,7 +149,7 @@ The Javascript is generated once, at the end of the first archive period.
 Feel free to [open an issue](https://github.com/bellrichm/weewx-jas/issues/new),
 [start a discussion in github](https://github.com/bellrichm/weewx-jas/discussions/new),
 or [post on WeeWX google group](https://groups.google.com/g/weewx-user).
-Because weewx-jas uses javascript to create the charts, a `weewx.log` is not always useful.
+Because WeeWX-JAS uses javascript to create the charts, a `weewx.log` is not always useful.
 But it never hurts to include one.
 When doing so, see [Help! Posting to weewx user](https://github.com/weewx/weewx/wiki/Help!-Posting-to-weewx-user)
 for information on capturing the log.

@@ -2,13 +2,13 @@
 
 ## Text ##
 
-Because weewx-jas allows the end user to select the language, it does not leverage WeeWX's translation infrastructure.
-As much as possible, weewx-jas does use the same constructs as outline in the [customization guide](https://weewx.com/docs/latest/customizing.htm#localization).
+Because WeeWX-JAS allows the end user to select the language, it does not leverage WeeWX's translation infrastructure.
+As much as possible, WeeWX-JAS does use the same constructs as outline in the [customization guide](https://weewx.com/docs/latest/customizing.htm#localization).
 The base internationalization is in the appropriate `lang` files.
 
-Because charts can be added to a weewx-jas installation, additional text might need to be translated. This could be additional titles, labels, etc.
+Because charts can be added to a WeeWX-JAS installation, additional text might need to be translated. This could be additional titles, labels, etc.
 These additional translations could be added to the `lang` files, but then they would be overwritten when the skin is updated.
-To get around this, weewx-jas defines a location in weewx.conf to put these translations, `[[[[lang]]]]` in the `[[[Extras]]]` section.
+To get around this, WeeWX-JAS defines a location in weewx.conf to put these translations, `[[[[lang]]]]` in the `[[[Extras]]]` section.
 
 If a new chart named, `memoryUsage` is defined that displays 3 series of data, `mem_size`, `mem_rss`, and `mem_shared`; the `lang` section for English would look like the following.
 ```
