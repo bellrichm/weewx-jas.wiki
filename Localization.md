@@ -30,7 +30,7 @@ If a new chart named, `memoryUsage` is defined that displays 3 series of data, `
 ## Dates and Times
 Formatting of dates and times are also done using javascript. The [momentjs library](https://momentjs.com/) is used. Because of this the [format](https://momentjs.com/docs/#/displaying/format/) to designate the layout of dates and times is different.
 
-weewx-jas also allows for the format of dates and times to be dependent on the context it is being displayed in.
+WeeWX-JAS also allows for the format of dates and times to be dependent on the context it is being displayed in.
 For example the date shown as an x-axis label might be different than what is shown in the tooltip.
 This results in date and time formats also being defined in the 'lang.conf' file under the `[Texts]` section.
 If one wishes to change the format but does not want or need to translate the skin, the weewx.conf can be updated to accomplish this.

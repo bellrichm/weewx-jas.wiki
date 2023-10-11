@@ -151,7 +151,7 @@ Feel free to [open an issue](https://github.com/bellrichm/weewx-jas/issues/new),
 or [post on WeeWX google group](https://groups.google.com/g/weewx-user).
 Because WeeWX-JAS uses javascript to create the charts, a `weewx.log` is not always useful.
 But it never hurts to include one.
-When doing so, see [Help! Posting to weewx user](https://github.com/weewx/weewx/wiki/Help!-Posting-to-weewx-user)
+When doing so, see [Help! Posting to WeeWX user](https://github.com/weewx/weewx/wiki/Help!-Posting-to-weewx-user)
 for information on capturing the log.
 Often times seeing what is in the browser console is useful.
 The console can be found in the browser's `developer tools`.
