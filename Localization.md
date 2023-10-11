@@ -1,6 +1,6 @@
 # Localization
 
-## Text ##
+## Text
 
 Because WeeWX-JAS allows the end user to select the language, it does not leverage WeeWX's translation infrastructure.
 As much as possible, WeeWX-JAS does use the same constructs as outline in the [customization guide](https://weewx.com/docs/latest/customizing.htm#localization).
@@ -10,7 +10,9 @@ Because charts can be added to a WeeWX-JAS installation, additional text might n
 These additional translations could be added to the `lang` files, but then they would be overwritten when the skin is updated.
 To get around this, WeeWX-JAS defines a location in weewx.conf to put these translations, `[[[[lang]]]]` in the `[[[Extras]]]` section.
 
-If a new chart named, `memoryUsage` is defined that displays 3 series of data, `mem_size`, `mem_rss`, and `mem_shared`; the `lang` section for English would look like the following.
+If a new chart named, `memoryUsage` is defined that displays 3 series of data, `mem_size`, `mem_rss`, and `mem_shared`;
+the `lang` section for English would look like the following.
+
 ```
     [[jas]]
         [[[Extras]]]
@@ -28,7 +30,10 @@ If a new chart named, `memoryUsage` is defined that displays 3 series of data, `
 ```
 
 ## Dates and Times
-Formatting of dates and times are also done using javascript. The [momentjs library](https://momentjs.com/) is used. Because of this the [format](https://momentjs.com/docs/#/displaying/format/) to designate the layout of dates and times is different.
+
+Formatting of dates and times are also done using javascript.
+The [momentjs library](https://momentjs.com/) is used.
+Because of this the [format](https://momentjs.com/docs/#/displaying/format/) to designate the layout of dates and times is different.
 
 WeeWX-JAS also allows for the format of dates and times to be dependent on the context it is being displayed in.
 For example the date shown as an x-axis label might be different than what is shown in the tooltip.
