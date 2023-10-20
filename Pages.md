@@ -36,19 +36,35 @@ The name of a cheetah include file that will be used to generate the ‘about’
 
 The name of a cheetah include file that will change the layout of all pages except the ‘about’ page.
 
+**Note: Due to the way Cheetah compiles templates, do *not* dynamically generate this file.**
+
 ## query_string_on
 
-Provides the ability to add a query string to requests for a `page` or requests for the page’s `data`.
+Provides the ability to add a query string to requests for the page's [HTML component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#html)
+or
+requests for the page’s [data component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#data).
 This allows the serving infrastructure to use the query string as part of the cache key.
-The `data` query string is the timestamp that the data was generated.
+The  pages' [data component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#data) is made up of
+the [data loader sub-component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#data-loader) and
+the [data helper sub-component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#data-helper).
+
+When `query_string_on` contains the value `data`:
+
+- The query string on request for the javascript portion of the [data loader sub-component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#data-loader)
+is the timestamp that the data was generated.
+- The query string on request for the HTML portion of the [data loader sub-component](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#data-loader)
+is the current timestamp.
+This ensures the HTML is never cached and it will be updated with the new javascript query string.
 This makes it easy to ‘break’ the cache when new data has been generated.
-The `page` query string is the current timestamp.
-This ensures the `page` is never cached an it will be updated with the new `data` query string.
+
+When `query_string_on` contains the value `page`:
+
+- The query string on the request for the [HTML](https://github.com/bellrichm/weewx-jas/wiki/Getting-Started#html)
+is the current timestamp. This value is deprecated and will be removed.
+
 Valid values are any combination of `page` and `data`.
 For example, `query_string_on = page, data` or `query_string_on = page` or `query_string_on = data`, etc.
 The default value is `not set`.
-
-**Note: Due to the way Cheetah compiles templates, do *not* dynamically generate this file.**
 
 ## The `[[[[[page-name]]]]]` stanza
 
@@ -88,14 +104,9 @@ When set to `secondary`, the page is placed in a `more` dropdown in the navbar.
 
 Controls if page sections are updated with MQTT data.
 
-
 ### query_string_on
 
-Provides the ability to add a query string to requests for a `page` or requests for the page’s `data`.
-Valid values are any combination of `page` and `data`.
-For example, `query_string_on = page, data` or `query_string_on = page` or `query_string_on = data`, etc.
-The default value is `not set`.
-This overrides the `query_string_on` setting in the[Page section](https://github.com/bellrichm/weewx-jas/wiki/Pages#query_string_on)
+Overrides the [query_string on](https://github.com/bellrichm/weewx-jas/wiki/Pages#query_string_on) at the page level.
 
 ### reload =
 
@@ -133,6 +144,8 @@ It should be set to `row`
 This option is only valid for `charts`.
 The only valid value is `mqtt`
 When set to `mqtt`, the chart updates with mqtt data.
+
+## Putting it all together
 
 The following will create a website with a `day` and `year` pages.
 The `day` page will automatically reload.
