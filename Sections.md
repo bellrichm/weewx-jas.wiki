@@ -7,7 +7,7 @@ Sections display information other than charts and can be included on any [page]
 
 ### grid_cols
 
-Override the default and page `hris_cols` setting.
+Override the default and page `grid_cols` setting.
 For more information see, [grid_cols](https://github.com/bellrichm/weewx-jas/wiki/Miscellaneous-Options#grid_cols-) at the page level.
 
 This section is used to display the current value of WeeWX observations.
@@ -31,7 +31,7 @@ The order of the `observation-name` sections controls the order are the observat
 ##### display =
 
 Controls if this observation is displayed in the page and/or modal.
-Default value is `page, modal` which results in the observation being displayed on the pagevand modal window'
+Default value is `page, modal` which results in the observation being displayed on the page and modal window.
 
 ##### max_decimals =
 

@@ -7,7 +7,7 @@ If `true` the client and server persistent state is deleted on successful connec
 ## disconnect =
 
 The number of seconds that the MQTT connection will stay connected (it will be disconnected after this amount).
-The defaukt us not set, meaning there is no 'auto disconnect'.
+The default us not set, meaning there is no 'auto disconnect'.
 
 ## enable =
 
@@ -40,6 +40,7 @@ If the connect has not succeeded within this number of seconds, it is deemed to 
 ## topic =
 
 The topic to subscribe to.
+Deprecated, use `[[[[[topics]]]]]` and `[[[[[[topic-name]]]]]]`.
 
 ## username =
 

@@ -13,6 +13,10 @@ The version of the bootstrap library to use. Normally this should not be changed
 
 The version of the bootstrap icons library to use. Normally this should not be changed.
 
+## chart_modal =
+
+When `True`, clicking on the chart title will display rhe chart in a modal window.
+
 ## css_override =
 
 The name of a cheetah include file that contains user specified CSS.
@@ -26,10 +30,6 @@ The default WeeWX database binding for WeeWX-JAS to use.
 ## date_picker_version =
 
 The version of the vanilla-datetimerange-picker library to use. Normally this should not be changed.
-
-## chart_modal =
-
-When `True`, clicking on the chart title will display rhe chart in a modal window.
 
 ## echarts_version =
 
@@ -46,7 +46,7 @@ WeeWX-JAS allows control over this via the `grid_cols` configuration option.
 This option is used to specify the classes for a given column of data.
 The  default value is `col-12 col-xl-6 mb-4`.
 The `col-12` says that the data too be rendered will take all twelve of Bootstrap's columns.
-Said a different way, the data will be in on column.  
+Said a different way, the data will be in one column.  
 The `col-xl-6` says that for [breakpoints](https://getbootstrap.com/docs/5.0/layout/breakpoints/) the data will take six of Bootstrap's twelve columns.
 Said a different way, the data will be rendered in two columns.
 The `mb-4` is specifying the [bottom margin](https://getbootstrap.com/docs/5.0/utilities/spacing/).
