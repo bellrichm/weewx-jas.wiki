@@ -8,7 +8,7 @@ To see the  predefined charts, browse the `[[chart_definitions]]` section of
 Each section under `[[[chart_definitions]]` is a separate chart.
 
 With the exception of `series` and `weewx`, options map directly to [EChart configuration options](https://echarts.apache.org/en/option.html).
-Specifically, objects ({}) in the EChart configuration map to sections ([]) in the weewx.conf.
+Specifically, objects `{}` in the EChart configuration map to sections `[]` in the weewx.conf.
 So if you wanted to configure the title for the chart, the EChart configuration would look like this.
 
 ```
@@ -37,7 +37,7 @@ This section is used to define the additional charts.
 
 Each  additional `chart` gets it is own section.
 The section is the name of the chart.
-The additional charts can then be included on any [page](ToDo:).
+The additional charts can then be included on any [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
 
 #### _EChart Options_
 
@@ -58,13 +58,7 @@ If not set, the variable `’chart-name’_title` in the `lang` files can be use
 
 ##### `[[[[[[[yAxis]]]]]]]`
 
-Used to specify optons specific the y-axis.
-
-###### `[[[[[[[[index-number]]]]]]]]`
-
-The ECharts index number of the y-axis the options are being specified for.
-
-###### _EChart Options_ =
+Used to specify optons specific to the y-axis.
 
 Any valid [yAxis option and sub-option(s)](https://echarts.apache.org/en/option.html#yAxis).
 
@@ -103,18 +97,30 @@ Putting it all together, the WeeWX configuration would look like this.
     [[jas]]
         [[[Extras]]]
             [[[[chart_definitions]]]]
-                [[[[[inTempChart]]]]]
+                [[[[[outHumidity]]]]]
                     [[[[[[title]]]]]]
                         left = "'center'"
-                        text = "'Inside Temperature'"
-                    [[[[[[series]]]]]]
-                        [[[[[[[inTemp]]]]]]]
-                            type = "'line'"
-                            smooth = true
-                            symbol = "'none'"
-                            [[[[[[[[label]]]]]]]]
-                                show = true
-                                fontSize = 20
+                        text = "'Outside Humidity'"
+                [[[[[[weewx]]]]]]
+                    data_binding = wx_view 
+                [[[[[[series]]]]]]
+                    [[[[[[[dewpoint]]]]]]]
+                        yAxisIndex = 0
+                        type = "'line'"
+                        smooth = true
+                        symbol = "'none'"                    
+                        [[[[[[[[label]]]]]]]]
+                            show = true
+                            fontSize = 20
+                        [[[[[[[[weewx]]]]]]]]
+                            data_binding = data_binding02    
+                    [[[[[[[outHumidity]]]]]]]
+                        yAxisIndex = 1
+                        type = "'scatter'"
+                        symbolSize = 5
+                        [[[[[[[[label]]]]]]]]
+                            show = true
+                            fontSize = 20
 ```
 
 Or using WeeWX-JAS defaults, a simple line chart of `inTemp` and `outTemp` would like lthis.
@@ -124,7 +130,7 @@ Or using WeeWX-JAS defaults, a simple line chart of `inTemp` and `outTemp` would
     [[jas]]
         [[[Extras]]]
             [[[chart_definitions]]]]
-                [[[[[inTempChart]]]]]
+                [[[[[TempChart]]]]]
                     [[[[[[series]]]]]]
                         [[[[[[[inTemp]]]]]]]
                         [[[[[[[outTemp]]]]]]]
