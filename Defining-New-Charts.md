@@ -2,11 +2,14 @@
 
 WeeWX uses [Apache ECharts](https://echarts.apache.org/en/index.html) to generate the charts.
 A very complete set of [reference documentation](https://echarts.apache.org/handbook/en/get-started) exists.
-WeeWX-JAS also contains some [basic charts](https://github.com/bellrichm/weewx-jas/wiki/Pages).
+WeeWX-JAS also contains some basic charts.
+To see the  predefined charts, browse the `[[chart_definitions]]` section of
+[skin.conf](https://github.com/bellrichm/weewx-jas/blob/master/skins/jas/skin.conf).
+Each section under `[[[chart_definitions]]` is a separate chart.
 
 With the exception of `series` and `weewx`, options map directly to [EChart configuration options](https://echarts.apache.org/en/option.html).
 Specifically, objects ({}) in the EChart configuration map to sections ([]) in the weewx.conf.
-So if you wanted to configure the title for the chart, the EChart configuration  would look like this.
+So if you wanted to configure the title for the chart, the EChart configuration would look like this.
 
 ```
 var option = {
