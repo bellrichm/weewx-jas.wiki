@@ -78,7 +78,11 @@ A configured `current` section would look something like this.
 ## The `[[[[forecast]]]]` section
 
 WeeWX-JAS uses [Aeris](https://www.aerisweather.com) for its forecast information.
-There is no configuration, but the `client_id =` and `client_secret =` must be set and then `[[[[forecast]]]]`  should be included on a [page](https://github.com/bellrichm/weewx-jas/wiki/Pages).
+The `client_id =` and `client_secret =` must be set.
+
+### enable = True
+
+Enables/Disables the forecast section.
 
 ```
 [StdReport]
