@@ -4,22 +4,22 @@ Pages are the base building block to display data.
 Pages consist of [sections](https://github.com/bellrichm/weewx-jas/wiki/Sections) and [charts](https://github.com/bellrichm/weewx-jas/wiki/Charts).
 WeeWX-JAS has the following pages.
 
-| Name          | Time period                  | Data ('no' aggregation) | Sum (chart) | Sum (current)     | Min/Max        |
-|---------------|------------------------------|-------------------------|-------------|-------------------|----------------|
-| about         | N/A                          | N/A                     | N/A         | N/A               | N/A            |
-| day           | Current day                  | Archive period          | Hour        | Current day       | Archive period |
-| last24hours   | Last 24 hours                | Archive period          | Hour        | Last 24 hours     | Archive period |
-| yesterday     | Previous day                 | Archive period          | Hour        | Previous day      | Archive period |
-| week          | Current week                 | Hour average            | Day         | Current week      | Hour           |
-| last7days     | Previous 7 days              | Hour average            | Day         | Previous 7 days   | Hour           |
-| month         | Current month                | Day average             | Day         | Current month     | Day            |
-| last31days    | Previous 31 days             | Day average             | Day         | Previous 31 days  | Day            |
-| year          | Current year                 | Day average             | Day         | Current year      | Day            |
-| last366days   | Previous 366 days            | Day average             | Day         | Previous 366 days | Day            |
-| month-archive | Historical month             | Hour average            | Day         | Display month     | Day            |
-| year-archive  | Historical year              | Day average             | Day         | Display year      | Day            |
-| yeartoyear    | Comparing data between years | Day average             | Day         | N/A               | Day            |
-| multiyear     | Multiple years in the x-axis | Day average             | Day         | N/A               | Day            |
+| Name          | Time period                  | Data ('no' aggregation) | Sum (chart)    | Sum (current)     | Min/Max        |
+|---------------|------------------------------|-------------------------|----------------|-------------------|----------------|
+| about         | N/A                          | N/A                     | N/A            | N/A               | N/A            |
+| day           | Current day                  | Archive period          | Archive period | Current day       | Archive period |
+| last24hours   | Last 24 hours                | Archive period          | Archive period | Last 24 hours     | Archive period |
+| yesterday     | Previous day                 | Archive period          | Archive period | Previous day      | Archive period |
+| week          | Current week                 | Hour average            | Hour           | Current week      | Hour           |
+| last7days     | Previous 7 days              | Hour average            | Hour           | Previous 7 days   | Hour           |
+| month         | Current month                | Day average             | Day            | Current month     | Day            |
+| last31days    | Previous 31 days             | Day average             | Day            | Previous 31 days  | Day            |
+| year          | Current year                 | Day average             | Day            | Current year      | Day            |
+| last366days   | Previous 366 days            | Day average             | Day            | Previous 366 days | Day            |
+| month-archive | Historical month             | Hour average            | Day            | Display month     | Day            |
+| year-archive  | Historical year              | Day average             | Day            | Display year      | Day            |
+| yeartoyear    | Comparing data between years | Day average             | Day            | N/A               | Day            |
+| multiyear     | Multiple years in the x-axis | Day average             | Day            | N/A               | Day            |
 
 - Time period: The period of time from which the data is displayed.
 - Data ('no' aggregation): The data displayed (usually in a chart) when no aggregation is specified.
